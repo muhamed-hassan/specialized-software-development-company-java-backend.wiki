@@ -16,3 +16,9 @@
 # Organization chart:
 
 ![Organization chart](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Organization%20Chart%20%5BJava%20backend%20-%20software%20development%20specialized%20company%5D.png)
+
+***
+
+# Adopted Architecture Overview:
+
+![Software_Development_Specialization](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Software_Development_Specialization.png)
