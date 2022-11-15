@@ -2,14 +2,13 @@
 
 1. Founders: [CEO + board of management]
 2. Start initiation other departments
-3. Add org chart as ref beside arch demo
-4. Bring resources with support of specialized recruitment/hr companies, then do a deal with them to maintain data for privacy purposes
-5. Do orientation sessions to every department along with its resources so they will be aware about the company and their mission upon arrival as newcomers
-6. Brand yourself via specialized marketing companies and avoid dirty business methods because they are illegal and unethical and you will have bad punishment consequences later
-7. Start looking for enterprise level projects (governmental services like telecom providers or Internet service providers and large client services like banks who are centrally controlled via the central bank can be automated using information technology theories which get acquired via universities worldwide) with support of people who should attend the contract deal, so they can study if the project feasible or not
-8. No need to move to cloud for data governance and privacy purposes, ONLY private data centers will be used besides it will be cost effective and system admins [Linux based] will have full control
-9. Service oriented architecture shall be adopted which is known recently as micro-services
-10. Apply physical security mechanisms to guard the company's boundaries by using access cards for employees, note that no need to log the 8 working hours because the work is based on trust and given word and project's objectives to be met AKA delivery
+3. Bring resources with support of specialized recruitment/hr companies, then do a deal with them to maintain data for privacy purposes
+4. Do orientation sessions to every department along with its resources so they will be aware about the company and their mission upon arrival as newcomers
+5. Brand yourself via specialized marketing companies and avoid dirty business methods because they are illegal and unethical and you will have bad punishment consequences later
+6. Start looking for enterprise level projects (governmental services like telecom providers or Internet service providers and large client services like banks who are centrally controlled via the central bank can be automated using information technology theories which get acquired via universities worldwide) with support of people who should attend the contract deal, so they can study if the project feasible or not
+7. No need to move to cloud for data governance and privacy purposes, ONLY private data centers will be used besides it will be cost effective and system admins [Linux based] will have full control
+8. Service oriented architecture shall be adopted which is known recently as micro-services
+9. Apply physical security mechanisms to guard the company's boundaries by using access cards for employees, note that no need to log the 8 working hours because the work is based on trust and given word and project's objectives to be met AKA delivery
 
 ***
 
