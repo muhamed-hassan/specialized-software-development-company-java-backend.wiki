@@ -8,7 +8,7 @@
 6. Start looking for [enterprise level](https://en.wikipedia.org/wiki/Enterprise_software#Enterprise_system) projects (governmental services like [telecom providers](https://en.wikipedia.org/wiki/Telecommunications) or [Internet service providers](https://en.wikipedia.org/wiki/Internet_service_provider) and large client services like banks who are centrally controlled via the central bank can be automated using information technology theories which get acquired via universities worldwide) with support of people who should attend the contract deal, so they can study if the project feasible or not
 7. No need to move to cloud for data governance and privacy purposes, ONLY private data centers will be used besides it will be cost effective and system admins [Linux based] will have full control
 8. [Service oriented architecture](https://en.wikipedia.org/wiki/Service-oriented_architecture) shall be adopted which is known recently as [microservices](https://en.wikipedia.org/wiki/Microservices)
-9. Apply physical security mechanisms to guard the company's boundaries by using access cards for employees, note that no need to log the 8 working hours because the work is based on trust and given word and project's objectives to be met AKA delivery
+9. Apply physical security mechanisms to guard the company's boundaries by using access cards (which contains embedded info about employee which defines him/her to the company as minimum photo and id) for employees, note that no need to log the 8 working hours because the work is based on trust and given word and project's objectives to be met AKA delivery
 
 ***
 
