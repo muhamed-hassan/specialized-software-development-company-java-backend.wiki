@@ -20,6 +20,8 @@
 
 * Kitchen area will be running via help-yourself method which means if you need a drink, make it for yourself
 
+** Legal and ethical capacity to avoid brining the company fucken down, you SHOULD do a project by project, which means if you already did a project deal, then it's compulsory to complete it steady stable in a production environment without any pitchy terrorist touches the code to do anything later once the project is delivered unless there are a new cubes in the business need to be automated, then there is another way to do it beside checking the old cubes. Information technologies theories which are taught worldwide will help you whether they're brought via professors consultation or via self study from verified references via the those universities.
+
 ***
 
 # Adopted Architecture Overview:
