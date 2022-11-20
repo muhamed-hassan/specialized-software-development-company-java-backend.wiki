@@ -10,6 +10,7 @@
 8. [Service oriented architecture](https://en.wikipedia.org/wiki/Service-oriented_architecture) shall be adopted which is known recently as [microservices](https://en.wikipedia.org/wiki/Microservices)
 9. Apply physical security mechanisms to guard the company's boundaries by using access cards (which contains embedded info about employee which defines him/her to the company as minimum photo and id) for employees, note that no need to log the 8 working hours because the work is based on trust and given word and project's objectives to be met AKA delivery
 10. Secured facility, new specialized locked building who is controlled from its gateway using the access cards for employees inside. No need for security staff. Also for proving incidents you need to install security cameras.
+11. Important: brand yourself directly to hire candidates later through other specialized recruitment/hr corporations via: `job fairs which will get held inside universities worldwide`
 
 ***
 
