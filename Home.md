@@ -20,7 +20,7 @@
 
 * Kitchen area will be running via help-yourself method which means if you need a drink, make it for yourself
 
-* Kitchen shall be refilled with drinks who contains legal caffeine (Tea, Coffee, Nescafe, ...) and powder milk upon need via the Operations Unit during the weekend
+* Kitchen shall be refilled with drinks who contains legal caffeine (Tea, Coffee, Nescafe, ...), powder milk, ... upon need via the Operations Unit during the weekend
 
 * Hint [Operations Unit]: Cleaning the facility shall be done via equipment with high quality to avoid energy draining for the stuff who are doing it, besides it shall be done during the 2 days of the weekend as a full day not constrained to 8 hours, then those stuff shall take a rest during the other 5 days.
 
