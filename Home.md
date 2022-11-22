@@ -1,6 +1,6 @@
 # Resources planning notes [full-time till retirement 60 years]:
 
-1. Founders: [CEO + board of management] => `Both CEO and board of management can be brought from retired security officers (military or police) AND high heads in government AND university professors [Hint: mix of them will be EXCELLENT to have a full clear vision towards the future and what should be delivered]`
+1. Founders: [CEO + board of management] => `Both CEO and board of management can be brought from retired security officers (military or police) AND high heads in government AND university professors [Hint: mix of them will be EXCELLENT to have a full clear vision towards the future and what should be delivered, also they'll have a background about what is the definition of a governing system, humanity, civilization, what does it mean to make a trade of between human lives and dirty money????]`
 2. Start initiation other departments
 3. Bring resources with support of specialized recruitment/hr companies, then do a deal with them to maintain data for privacy purposes
 4. Do orientation sessions to every department along with its resources so they will be aware about the company and their mission upon arrival as newcomers
