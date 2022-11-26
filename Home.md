@@ -42,6 +42,6 @@
 
 ***
 
-# Adopted Architecture Overview:
+# Adopted [Architecture](https://en.wikipedia.org/wiki/Frontend_and_backend) Overview:
 
 ![Software_Development_Specialization](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Software_Development_Specialization.png)
