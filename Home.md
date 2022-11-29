@@ -26,7 +26,7 @@
 
 ![Organization chart](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Organization%20Chart%20%5BJava%20backend%20-%20software%20development%20specialized%20company%5D.png)
 
-* **Legal, ethical and stable type:** Corporation who issues its stocks in the stocks market for financing purposes besides other stuff, kindly note that the `Accounting Unit` will take care of those things to bring legal and stable monetary value over long run to stabilize the company besides governmental aids and others from charity funders worldwide
+* **Legal, ethical and stable type:** Corporation who issues its stocks in the stocks market for financing purposes besides other stuff, kindly note that the `Accounting Unit` will take care of those things to bring legal and stable monetary value over long run to stabilize the company besides governmental aids (temporarily till full stabilization to initiate other corporations using similar model) and others from charity funders (temporarily till full stabilization to initiate other corporations using similar model) worldwide
 
 * `Kitchen area` will be running via help-yourself method which means if you need a drink, make it for yourself
 
