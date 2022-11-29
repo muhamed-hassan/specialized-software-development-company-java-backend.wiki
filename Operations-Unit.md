@@ -1,4 +1,4 @@
-* Cleaning the facility shall be done via equipment with high quality to avoid energy draining for the stuff who are doing it, besides it shall be done during the 2 days of the weekend as a full day not constrained to 8 hours, then those stuff shall take a rest during the other 5 days.
+* Cleaning the facility shall be done via equipment with high quality to avoid energy draining for the stuff who are doing it, besides it shall be done during the 2 days of the weekend, then those stuff shall take a rest during the other 5 days. It's a high physical activity, so the stuff shall take a rest due to that.
 
 * Internal maintenance stuff shall do their periodical checkup during those 2 days of the weekend as well, then those stuff shall take a rest during the other 5 days.
 
