@@ -9,3 +9,7 @@ Who are university degree holders implicitly that know the benefits of reusing t
 ***
 
 Human Resources Planning: `Max 10 in the Board + 1 CEO`
+
+***
+
+[Reference](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/): Nice to check the part of `Project Contracts`
