@@ -1,1 +1,11 @@
-...
+* Cleaning the facility shall be done via equipment with high quality to avoid energy draining for the stuff who are doing it, besides it shall be done during the 2 days of the weekend as a full day not constrained to 8 hours, then those stuff shall take a rest during the other 5 days.
+
+* Internal maintenance stuff shall do their periodical checkup during those 2 days of the weekend as well, then those stuff shall take a rest during the other 5 days.
+
+* Some of the Internal maintenance stuff shall shutdown the servers (bare metal) of testing-environment after 22.00 then switch them on 07.00 to reduce the cost of electricity bills, then those stuff shall take a rest during the 2 days of weekend.
+
+* Some of the Internal maintenance stuff shall come before 07.00 to initiate the facility and have 8 working hours, then those stuff shall take a rest during the 2 days of weekend.
+
+* Some of the Internal maintenance stuff shall come at the mid-day to start shutting down procedures of the facility and have 8 working hours, then those stuff shall take a rest during the 2 days of weekend.
+
+* Use light bulbs who has cost-saving technology built-in because it shuts down itself automatically once there is no human existence to save energy consumption, hence electricity bills.
