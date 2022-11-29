@@ -1,4 +1,4 @@
-# Prerequisites to initiate this corporation type, you need to have 3 similar corporations to do the recruitment/hr functions and marketing functions.
+# Prerequisites to initiate this corporation type, you need to have other 2 similar corporations to do the recruitment/hr functions and marketing functions.
 
 # Just replace the cube of 'software development unit' to a specialized unit recruitment/hr or marketing. The cube replacement represents the main function (activity) of the corporation.
 
