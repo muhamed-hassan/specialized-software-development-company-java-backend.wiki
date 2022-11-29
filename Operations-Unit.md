@@ -9,3 +9,7 @@
 * Some of the Internal maintenance stuff shall come at the mid-day to start shutting down procedures of the facility and have 8 working hours, then those stuff shall take a rest during the 2 days of weekend.
 
 * Use light bulbs who has cost-saving technology built-in because it shuts down itself automatically once there is no human existence to save energy consumption, hence electricity bills.
+
+* `Kitchen area` will be running via help-yourself method which means if you need a drink, make it for yourself
+
+* `Kitchen` shall be refilled with drinks who contains legal caffeine (Tea, Coffee, Nescafe, ...), powder milk, ... upon need via the Operations Unit during the weekend
