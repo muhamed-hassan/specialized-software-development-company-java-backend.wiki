@@ -2,7 +2,7 @@
 
 * Internal maintenance stuff shall do their periodical checkup during those 2 days of the weekend as well, then those stuff shall take a rest during the other 5 days, to avoid distracting other employees.
 
-* Some of the Internal maintenance stuff shall shutdown the servers (bare metal) of `testing environment` after 22.00 then switch them on 07.00 to reduce the cost of electricity bills, then those stuff shall take a rest during the 2 days of weekend.
+* Some of the Internal maintenance stuff shall shutdown the servers (bare metal) of `testing environment` after 22.00 then switch them on 07.00 to reduce the cost of electricity bills, then those stuff shall take a rest during the 2 days of weekend. Fixed shifts (8 hours per day).
 
 * Some of the Internal maintenance stuff shall come before 07.00 to initiate the facility and have 8 working hours, then those stuff shall take a rest during the 2 days of weekend.
 
