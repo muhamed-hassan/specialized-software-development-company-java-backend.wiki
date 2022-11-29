@@ -8,7 +8,7 @@
 
 # Resources planning notes [full-time till retirement 60 years]:
 
-1. [Founders: [CEO + board of management]](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D)
+1. [Founders: [CEO + Board of Management]](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D)
 2. Start initiation other departments
 3. Bring resources with support of specialized recruitment/hr companies, then do a deal with them to maintain data for [privacy](https://en.wikipedia.org/wiki/Information_privacy) purposes
 4. Do orientation sessions to every department along with its resources so they will be aware about the company and their mission upon arrival as newcomers
