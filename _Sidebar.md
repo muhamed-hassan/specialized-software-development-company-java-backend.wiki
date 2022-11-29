@@ -1,0 +1,1 @@
+1. [Founders: [CEO + Board of Management]](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D)
