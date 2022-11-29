@@ -32,17 +32,7 @@
 
 * `Kitchen` shall be refilled with drinks who contains legal caffeine (Tea, Coffee, Nescafe, ...), powder milk, ... upon need via the `Operations Unit` during the weekend
 
-* `Operations Unit`: Cleaning the facility shall be done via equipment with high quality to avoid energy draining for the stuff who are doing it, besides it shall be done during the 2 days of the weekend as a full day not constrained to 8 hours, then those stuff shall take a rest during the other 5 days.
-
-* `Operations Unit`: Internal maintenance stuff shall do their periodical checkup during those 2 days of the weekend as well, then those stuff shall take a rest during the other 5 days. 
-
-* `Operations Unit`: Some of the Internal maintenance stuff shall shutdown the servers (bare metal) of `testing-environment` after 22.00 then switch them on 07.00 to reduce the cost of electricity bills, then those stuff shall take a rest during the 2 days of weekend.
-
-* `Operations Unit`: Some of the Internal maintenance stuff shall come before 07.00 to initiate the facility and have 8 working hours, then those stuff shall take a rest during the 2 days of weekend.
-
-* `Operations Unit`: Some of the Internal maintenance stuff shall come at the mid-day to start shutting down procedures of the facility and have 8 working hours, then those stuff shall take a rest during the 2 days of weekend.
-
-* `Operations Unit`: Use light bulbs who has cost-saving technology built-in because it shuts down itself automatically once there is no human existence to save energy consumption, hence electricity bills.
+* `Operations Unit`: [more details to check.](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Operations-Unit)
 
 **Legal and ethical capacity to avoid brining the company fucken down, you SHOULD do a project by project, which means if you already did a project deal, then it's compulsory to complete it steady stable in a production environment without any pitchy terrorist touches the code to do anything later once the project is delivered unless there are a new cubes in the business need (AKA new contract after multiple decades) to be automated, then there is another way to do it beside checking the old cubes. Information technologies theories which are taught worldwide will help you whether they're brought via professors consultation (preferred if theoretical experience doesn't exist to avoid inventing the fucken wheel based on ignorance) or via self study from verified references via the those universities.**
 
