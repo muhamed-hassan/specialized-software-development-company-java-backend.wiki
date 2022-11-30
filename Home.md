@@ -2,7 +2,7 @@
 
 # Just replace the cube of 'software development unit' to a specialized unit recruitment/hr or marketing. The cube replacement represents the main function (activity) of the corporation.
 
-# `Hiring system` (like the system to get exams results without the need of physical human existence inside the university) shall be tied to local  universities without determination of university degree type because some people shifts their career after graduation or in the mid of their lives as long as he/she is qualified enough to do the job. 
+# `Hiring system`: [more details to check](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Hiring-system)
 
 ***
 
