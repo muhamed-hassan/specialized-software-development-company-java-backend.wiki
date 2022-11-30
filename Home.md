@@ -2,7 +2,7 @@
 
 # Just replace the cube of 'software development unit' to a specialized unit recruitment/hr or marketing. The cube replacement represents the main function (activity) of the corporation.
 
-# `Hiring system`: [more details to check](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Hiring-system)
+# `Hiring system`: [mandatory details to check](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Hiring-system)
 
 ***
 
