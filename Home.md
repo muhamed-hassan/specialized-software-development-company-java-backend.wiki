@@ -30,8 +30,6 @@
 
 * **[Operations Unit](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Operations-Unit)**
 
-**Legal and ethical capacity to avoid brining the company fucken down, you SHOULD do a project by project, which means if you already did a project deal, then it's compulsory to complete it steady stable in a production environment without any pitchy terrorist touches the code to do anything later once the project is delivered unless there are a new cubes in the business need (AKA new contract after multiple decades) to be automated, then there is another way to do it beside checking the old cubes. Information technologies theories which are taught worldwide will help you whether they're brought via professors consultation (preferred if theoretical experience doesn't exist to avoid inventing the fucken wheel based on ignorance) or via self study from verified references via the those universities.**
-
 # Illegal drinks (alcoholic) and drugs and smoking are not allowed inside the facility, also employees with such illegal fucken habits are not allowed in such facility
 
 ***
