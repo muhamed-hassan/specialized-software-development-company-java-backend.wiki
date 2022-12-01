@@ -13,3 +13,9 @@ Human Resources Planning: `Max 10 in the Board + 1 CEO`
 ***
 
 [Reference](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/): Nice to check the part of `Project Contracts`
+
+***
+
+# Life wisdom to avoid hitting the wall again and wasting human resources and money and other.
+![1667508309960](https://user-images.githubusercontent.com/17825804/204983786-498273d5-4cba-41b6-b520-10257dcde075.jpeg)
+
