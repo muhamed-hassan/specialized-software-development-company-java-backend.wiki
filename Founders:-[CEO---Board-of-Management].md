@@ -8,7 +8,7 @@ Who are university degree holders implicitly that know the benefits of reusing t
 
 ***
 
-Human Resources Planning: `Max 10 in the Board + 1 CEO`
+Human Resources Planning: `5 in the Board + 1 CEO`
 
 ***
 
