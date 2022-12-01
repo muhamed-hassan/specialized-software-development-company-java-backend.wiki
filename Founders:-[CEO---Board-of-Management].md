@@ -16,6 +16,6 @@ Human Resources Planning: `Max 10 in the Board + 1 CEO`
 
 ***
 
-# Life wisdom to avoid hitting the wall again and wasting human resources and money and other.
+# Life wisdom to avoid hitting the wall again and again, Which means wasting human resources and money and others.
 ![1667508309960](https://user-images.githubusercontent.com/17825804/204983786-498273d5-4cba-41b6-b520-10257dcde075.jpeg)
 
