@@ -19,6 +19,7 @@
 9. Apply [physical security](https://en.wikipedia.org/wiki/Physical_security) mechanisms to guard the company's boundaries by using access cards (which contains embedded info about employee which defines him/her to the company as photo and id and full name) for employees, note that no need to log the `8 working hours` (Thieves have no education at all, so they work 24 hours per day as slaves because they're not able to finish the work within the 8 working hours time window) because the work is based on trust and given word and project's objectives to be met AKA delivery
 10. Secured facility, new specialized locked building who is controlled from its gateway using the access cards for employees inside. No need for security staff. Also for proving incidents you need to install security cameras.
 11. **Important**: Brand yourself directly to hire candidates later through other specialized recruitment/hr corporations via: `job fairs which will get held inside universities worldwide` - [Reference](https://www.linkedin.com/pulse/effective-cost-branding-specialized-software-companies-mohamed-hassan/)
+12. [Corporate Internships](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Corporate-Internship-Programs) after full stabilization and delivering 1 successful project to the society.
 
 ***
 
