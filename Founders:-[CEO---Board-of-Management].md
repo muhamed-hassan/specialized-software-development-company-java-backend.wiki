@@ -18,7 +18,7 @@ Human Resources Planning: `5 in the Board + 1 CEO`
 
 It's considered as a **standalone corporate** which solves the society's issues using its main function.
 
-Not a private one which is illegal/unethical in the job market to start utilizing the acquired science and knowledge from university grads and vocational education grads. I think its time to give a chance to those hard minded people to think about investing in banks and stocks market, the value of their cash is declining with time due to the rise of the civilization 🙄
+Not a [private](https://en.wikipedia.org/wiki/Uncontacted_peoples) one which is illegal/unethical in the job market to start utilizing the acquired science and knowledge from university grads and vocational education grads. I think its time to give a chance to those hard minded people to think about investing in banks and stocks market, the value of their cash is declining with time due to the rise of the civilization 🙄
 
 Not a public one because it'll bring a country fucken down on its knees, because the main priority is fighting crimes whether using military or police forces to protect people and their belongings. Governing systems spent suitable time in raising wise good citizens, so it's time after graduation to solve the society's issues in a standalone manner with a little push during the stabilization phase but with continuous support to the society from this standalone model like unemployment and connecting university grads to the reality not a fucken fantasy world as our case now 🙄
 
