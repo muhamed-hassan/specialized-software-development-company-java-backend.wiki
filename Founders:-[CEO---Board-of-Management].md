@@ -16,7 +16,7 @@ Human Resources Planning: `5 in the Board + 1 CEO`
 
 ***
 
-It's considered as a standalone corporate which solves the society's issues using its main function.
+It's considered as a **standalone corporate** which solves the society's issues using its main function.
 
 Not a private one which is illegal/unethical in the job market to start utilizing the acquired science and knowledge from university grads and vocational education grads. I think its time to give a chance to those hard minded people to think about investing in banks and stocks market, the value of their cash is declining with time due to the rise of the civilization 🙄
 
