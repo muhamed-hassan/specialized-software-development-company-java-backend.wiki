@@ -1,6 +1,6 @@
 # Prerequisites to initiate this corporation type, you need to have other 2 similar corporations to do the recruitment/hr functions and marketing functions.
 
-# Just replace the cube of 'software development unit' to a specialized unit recruitment/hr or marketing. The cube replacement represents the main function (activity) of the corporation.
+# Just replace the cube of 'software development unit' to a specialized unit recruitment/hr or marketing. The cube replacement represents the main function (activity) of the corporation, which means its source of income that maintains the stability of a corporation besides supporting the surrounding societies via taxes (part of development given to societies managed via governing systems) and giving internships to the newcomers to the job market after graduation (University | Vocational) which mimics real world experience and knowledge.
 
 # `Hiring system`: [mandatory details to check.](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Hiring-system)
 
