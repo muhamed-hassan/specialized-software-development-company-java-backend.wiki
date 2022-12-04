@@ -23,6 +23,8 @@ It's considered as a **standalone corporate** which solves the society's issues 
 Not a [private](https://en.wikipedia.org/wiki/Uncontacted_peoples) one which is illegal/unethical in the job market to start utilizing the acquired science and knowledge from university grads and vocational education grads. I think its time to give a chance to those hard minded people to think about investing in banks and stocks market, the value of their cash is declining with time due to the rise of the civilization 🙄
 ![image](https://user-images.githubusercontent.com/17825804/205477550-edd822a1-4288-4fcb-945f-af13cb2a5476.png)
 
+**Hint:** Jiggling is one of Allah's (GOD of universe) creatures, he is the creator of everything, to put us in a period to test our Faith in him by our doings, so don't be afraid from those mother fuckers ancient tribes thieves, because the rules will be broken. This kind of evil is made to test a person whether he/she has a faith or not. Consider it as illusion. The disbeliever will fall for it, like those ancient tribes (PRIVATE) 
+
 ***
 
 Not a public one because it'll bring a country fucken down on its knees, because the main priority is fighting crimes whether using [`military or police forces`](https://en.wikipedia.org/wiki/Special_forces) to protect people and their belongings. Governing systems spent suitable time in raising wise good citizens, so it's time after graduation to solve the society's issues in a standalone manner with a little push during the stabilization phase but with continuous support to the society from this standalone model like unemployment and connecting university grads to the reality not a fucken fantasy world as our case now 🙄
