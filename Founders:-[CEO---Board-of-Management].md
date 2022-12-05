@@ -29,7 +29,7 @@ Source as a Reference [We don't memorize it mate 😇]: Quran
 
 `( 79 ) And Pharaoh said, "Bring to me every learned magician." ( 80 ) So when the magicians came, Moses said to them, "Throw down whatever you will throw." ( 81 ) And when they had thrown, Moses said, "What you have brought is [only] magic. Indeed, Allah will expose its worthlessness. Indeed, Allah does not amend the work of corrupters. ( 82 ) And Allah will establish the truth by His words, even if the criminals dislike it."` [Sura Yunus - Aya 79 to Aya 82]
 
-**`Hint:`**: Faith in Allah and moderate level of physical and mental strength (Body's energy shall be leveled up a bit mate without depending on Jiggling, just pure science) can fuck this bull shit. No worries 😇.
+**`Hint:`**: Faith in Allah and moderate level of physical and mental strength (Body's energy shall be leveled up a bit mate without depending on Jiggling ☯️😑👿💩👹🦨🥢🧘‍♀️🧘‍♂️🎲🎎 YOGA SHAOLIN, just pure science) can fuck this bull shit. No worries 😇.
 
 ***
 
