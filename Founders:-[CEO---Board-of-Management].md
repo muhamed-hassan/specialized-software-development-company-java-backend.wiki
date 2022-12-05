@@ -29,6 +29,8 @@ Source as a Reference [We don't memorize it mate 😇]: Quran
 
 `( 79 ) And Pharaoh said, "Bring to me every learned magician." ( 80 ) So when the magicians came, Moses said to them, "Throw down whatever you will throw." ( 81 ) And when they had thrown, Moses said, "What you have brought is [only] magic. Indeed, Allah will expose its worthlessness. Indeed, Allah does not amend the work of corrupters. ( 82 ) And Allah will establish the truth by His words, even if the criminals dislike it."` [Sura Yunus - Aya 79 to Aya 82]
 
+**`Hint:`**: Faith in Allah and moderate level of physical and mental strength (Body's energy shall be leveled up a bit mate without depending on Jiggling, just pure science) can fuck this bull shit. No worries 😇.
+
 ***
 
 Not a public one because it'll bring a country fucken down on its knees, because the main priority is fighting crimes whether using [`military or police forces`](https://en.wikipedia.org/wiki/Special_forces) to protect people and their belongings. Governing systems spent suitable time in raising wise good citizens, so it's time after graduation to solve the society's issues in a standalone manner with a little push during the stabilization phase but with continuous support to the society from this standalone model like unemployment and connecting university grads to the reality not a fucken fantasy world as our case now 🙄
