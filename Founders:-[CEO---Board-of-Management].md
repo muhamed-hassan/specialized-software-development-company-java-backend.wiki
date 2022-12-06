@@ -29,6 +29,12 @@ Source as a Reference [We don't memorize it mate 😇]: Quran
 
 `( 79 ) And Pharaoh said, "Bring to me every learned magician." ( 80 ) So when the magicians came, Moses said to them, "Throw down whatever you will throw." ( 81 ) And when they had thrown, Moses said, "What you have brought is [only] magic. Indeed, Allah will expose its worthlessness. Indeed, Allah does not amend the work of corrupters. ( 82 ) And Allah will establish the truth by His words, even if the criminals dislike it."` [Sura Yunus - Aya 79 to Aya 82]
 
+Allah gives us the solution during the finite-test-period to have our dignity kept, just check the below:
+
+`( 96 ) And if only the people of the cities had believed and feared Allah, We would have opened upon them blessings from the heaven and the earth; but they denied [the messengers], so We seized them for what they were earning."` [Sura Al-A'raaf - Aya 96]
+
+`Fight legally till you drop 💪`
+
 **`Hint:`**: Faith in Allah and moderate level of physical and mental strength (Body's energy shall be leveled up a bit mate without depending on Jiggling ☯️😑👿💩👹🦨🥢🧘‍♀️🧘‍♂️🎲🎎 YOGA SHAOLIN, just pure science [It's recommended to have a balanced routine which combines moderate physical conditioning program `[Hint: males ♂️ programs are different a bit from females ♀️ programs because of their biological design]` with nice food (don't follow rumors regarding healthy foods and diet and fucken rumors. Eat what ever you like except pork and alcoholic drinks and nasty food like dead animals. Allowed animals (Cow 🐄, Sheep 🐑, Chicken 🐓, Duck 🦆) shall be slaughtered only and this is enough not be killed because it becomes a poison later to the body. Be clean always mate.)]) can fuck this bull shit. No worries 😇.
 
 ***
