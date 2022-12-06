@@ -39,7 +39,7 @@ Allah gives us the solution during the finite-test-period to have our dignity ke
 
 `By the way: job market belongs to a country NOT the mother fuckers ancient tribes AKA investors`
 
-`Mother fuckers ancient tribes AKA investors are identified via some keywords in their illegal/unethical job contracts like probation-period and notice-period and job-period which is limited not made to the retirement age [60 years for both males and females] which is an insult to a human`
+`Mother fuckers ancient tribes AKA investors are identified via some keywords in their illegal/unethical job contracts like probation-period and notice-period and job-period which is limited not made to the retirement age [60 years for both males ♂️ and females ♀️] which is an insult to a human`
 
 ***
 
