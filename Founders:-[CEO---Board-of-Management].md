@@ -37,6 +37,8 @@ Allah gives us the solution during the finite-test-period to have our dignity ke
 
 `Fight legally till you drop 💪`
 
+`By the way: job market belongs to a country NOT the mother fuckers ancient tribes AKA investors`
+
 ***
 
 Not a public one because it'll bring a country fucken down on its knees, because the main priority is fighting crimes whether using [`military or police forces`](https://en.wikipedia.org/wiki/Special_forces) to protect people and their belongings. Governing systems spent suitable time in raising wise good citizens, so it's time after graduation to solve the society's issues in a standalone manner with a little push during the stabilization phase but with continuous support to the society from this standalone model like unemployment and connecting university grads to the reality not a fucken fantasy world as our case now 🙄
