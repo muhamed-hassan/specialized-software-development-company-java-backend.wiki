@@ -23,7 +23,7 @@ It's considered as a **standalone corporate** which solves the society's issues 
 Not a [private](https://en.wikipedia.org/wiki/Uncontacted_peoples) one which is illegal/unethical in the job market to start utilizing the acquired science and knowledge from university grads and vocational education grads. I think its time to give a chance to those hard minded people to think about investing in banks and stocks market, the value of their cash is declining with time due to the rise of the civilization 🙄
 ![image](https://user-images.githubusercontent.com/17825804/205477550-edd822a1-4288-4fcb-945f-af13cb2a5476.png)
 
-**Hint:** Jiggling 🤮👿💩☠️👽 is one of Allah's (GOD of universe) creatures, he is the creator of everything, to put us in a period to test our Faith in him by our doings, so don't be afraid from those mother fuckers ancient tribes `Hint: known as INVESTORS in our time, those mother fuckers who came from illegal families are the main threat to our societies worldwide. Its just a matter of time before their bodies get evaporated. Seed was the magic (Jiggling) which is used to duplicate the molecules of the money unit (paper based form like the one issued from the central bank per country), then those thieves have been forced to integrate with the society by providing fake jobs to get real money because their money which is made from magic is illusion. But their fucking process takes some time once the target is identified is vanished with time.` Because the rules will be broken via Allah for believers in him. This kind of evil is made to test a person whether he/she has a faith or not. Consider it as illusion. The disbeliever will fall for it, like those ancient tribes (PRIVATE) 
+**Hint:** Jiggling 🤮👿💩☠️👽 is one of Allah's (GOD of universe) creatures, he is the creator of everything, to put us in a period to test our Faith in him by our doings, so don't be afraid from those mother fuckers ancient tribes `Hint: known as INVESTORS (business owners) in our time, those mother fuckers who came from illegal families are the main threat to our societies worldwide. Its just a matter of time before their bodies get evaporated. Seed was the magic (Jiggling) which is used to duplicate the molecules of the money unit (paper based form like the one issued from the central bank per country), then those thieves have been forced to integrate with the society by providing fake jobs to get real money because their money which is made from magic is illusion. But their fucking process takes some time once the target is identified is vanished with time.` Because the rules will be broken via Allah for believers in him. This kind of evil is made to test a person whether he/she has a faith or not. Consider it as illusion. The disbeliever will fall for it, like those ancient tribes (PRIVATE) 
 
 Source as a Reference [We don't memorize it mate 😇]: Quran
 
@@ -37,9 +37,9 @@ Allah gives us the solution during the finite-test-period to have our dignity ke
 
 `Fight legally/ethically till you drop 💪 - Know the game rules (System) to vanish them effectively`
 
-`By the way: job market belongs to a country NOT the mother fuckers ancient tribes AKA investors`
+`By the way: job market belongs to a country NOT the mother fuckers ancient tribes AKA investors (business owners)`
 
-`Mother fuckers ancient tribes AKA investors are identified via some keywords in their illegal/unethical job contracts like probation-period and notice-period and job-period which is limited not made to the retirement age [60 years for both males ♂️ and females ♀️] which is an insult to a human`
+`Mother fuckers ancient tribes AKA investors (business owners) are identified via some keywords in their illegal/unethical job contracts like probation-period and notice-period and job-period which is limited not made to the retirement age [60 years for both males ♂️ and females ♀️] which is an insult to a human`
 
 ***
 
