@@ -12,7 +12,7 @@ Human Resources Planning: `5 in the Board + 1 CEO`
 
 ***
 
-[Reference](https://www.linkedin.com/pulse/how-avoid-mad-scientist-syndrome-mohamed-hassan/): Nice to check the part of `Project Contracts`
+**`Project Contracts:`** Requires the attendance of CTO, Java Architect, Legal Affairs and CEO [is part of the board of management].
 
 ***
 
