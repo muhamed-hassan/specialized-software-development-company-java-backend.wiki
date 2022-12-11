@@ -1,6 +1,6 @@
 Both CEO and board of management can be brought from:
 * 1 Professor who holds a bloody hell strong 💪 record in `information systems` (ACTs as CEO which is mandatory to be selected wisely via the Board of Management) AND 
-* retired security officers (military or police) AND 
+* 1 retired security officers (military or police) (is mandatory to be in the board) AND
 * retired high heads in government AND 
 * retired university professors [Bring experienced software managers in the market regardless of their title temporarily till full stabilization upon declaring the vanishment of terrorists (Thieves) in the industry]
 
