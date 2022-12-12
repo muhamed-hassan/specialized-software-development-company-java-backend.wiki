@@ -6,6 +6,10 @@
 
 ***
 
+# [Corporation Type](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Corporation-Type)
+
+***
+
 # Resources planning notes [full-time till retirement 60 years]:
 
 1. [Founders: [CEO + Board of Management]](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D)
