@@ -16,7 +16,7 @@ Human Resources Planning: `5 in the Board + 1 CEO`
 
 ***
 
-It's considered as a **standalone corporate** which solves the society's issues using its main function.
+It's considered as a **standalone corporate** like a bank which solves the society's issues using its main function.
 
 ***
 
