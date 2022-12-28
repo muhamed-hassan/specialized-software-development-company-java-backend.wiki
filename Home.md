@@ -26,14 +26,13 @@ Just replace the cube of `software development unit` to a specialized unit recru
 8. [Service oriented architecture](https://en.wikipedia.org/wiki/Service-oriented_architecture) shall be adopted which is known recently as [microservices](https://en.wikipedia.org/wiki/Microservices)
 9. [Corporation Security Mechanisms](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Corporation-Security-Mechanisms)
 10. [Corporate Internships](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Corporate-Internship-Programs) after full stabilization and delivering 1 successful project to the society.
+11. Notes about [Operations Unit.](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Operations-Unit)
 
 ***
 
 # Organization chart:
 
 ![Organization chart](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Organization%20Chart%20%5BJava%20backend%20-%20software%20development%20specialized%20company%5D.png)
-
-* **[Operations Unit](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Operations-Unit)**
 
 # Illegal drinks (alcoholic) and drugs and smoking are not allowed inside the facility, also employees with such illegal fucken habits are not allowed in such facility
 
