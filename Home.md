@@ -34,7 +34,7 @@ Just replace the cube of `software development unit` to a specialized unit recru
 
 ![Organization chart](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Organization%20Chart%20%5BJava%20backend%20-%20software%20development%20specialized%20company%5D.png)
 
-# Illegal drinks (alcoholic) and drugs and smoking are not allowed inside the facility, also employees with such illegal fucken habits are not allowed in such facility
+## Illegal drinks (alcoholic) and drugs and smoking are not allowed inside the facility, also employees with such illegal fucken habits are not allowed in such facility
 
 ***
 
