@@ -2,7 +2,7 @@ Prerequisites to initiate this corporation type, you need to have other 2 simila
 
 ***
 
-Just replace the cube of `software development unit` to a specialized unit recruitment/hr or marketing. The cube replacement represents the main function (activity) of the corporation, which means its source of income that maintains the stability of a corporation besides supporting the surrounding societies via [taxes](https://en.wikipedia.org/wiki/Tax) (part of development given to societies managed via governing systems) and giving internships to the newcomers to the job market after graduation (University | Vocational) which mimics real world experience and knowledge.
+Just replace the cube of `software development unit` to a specialized unit recruitment/hr or marketing. The cube replacement represents the main function (activity) of the corporation, which means its source of income that maintains the stability of a corporation besides supporting the surrounding societies via [taxes](https://en.wikipedia.org/wiki/Tax) (part of development given to societies managed via [governing system](https://en.wikipedia.org/wiki/Government)s) and giving internships to the newcomers to the job market after graduation (University | Vocational) which mimics real world experience and knowledge.
 
 ***
 
