@@ -10,7 +10,7 @@ Just replace the cube of `software development unit` to a specialized unit recru
 
 ***
 
-# [Corporation Type](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Corporation-Type)
+# [Corporation Type (Legal, ethical and a stable one)](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Corporation-Type)
 
 ***
 
@@ -32,8 +32,6 @@ Just replace the cube of `software development unit` to a specialized unit recru
 # Organization chart:
 
 ![Organization chart](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Organization%20Chart%20%5BJava%20backend%20-%20software%20development%20specialized%20company%5D.png)
-
-* **[Legal, ethical and stable Corporation type](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Corporation-Type)** 
 
 * **[Operations Unit](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Operations-Unit)**
 
