@@ -1,6 +1,6 @@
-Both CEO and board of management can be brought from:
-* 1 Professor who holds a bloody hell strong 💪 record in [`information systems`](https://en.wikipedia.org/wiki/Information_system) (ACTs as CEO which is mandatory to be selected wisely via the Board of Management) AND 
-* 1 retired security officers (military or police) (is mandatory to be in the Board of Management) AND
+Both CEO and [board of management](https://en.wikipedia.org/wiki/Board_of_directors) can be brought from:
+* 1 Professor who holds a bloody hell strong 💪 record in [`information systems`](https://en.wikipedia.org/wiki/Information_system) who ACTs as [CEO](https://en.wikipedia.org/wiki/Chief_executive_officer) which is mandatory to be selected wisely via the Board of Management AND 
+* 1 retired security officer (military or police) is mandatory to be in the Board of Management AND
 * retired high heads in government AND 
 * retired university professors [Bring experienced software managers in the market regardless of their title temporarily till full stabilization upon declaring the vanishment of terrorists (Thieves) in the industry]
 
@@ -9,10 +9,6 @@ Who are university degree holders implicitly that know the benefits of reusing t
 ***
 
 Human Resources Planning: `5 in the Board + 1 CEO`
-
-***
-
-**`Project Contracts:`** Requires the attendance of CTO, Java Architect, Legal Affairs and CEO [is part of the board of management].
 
 ***
 
