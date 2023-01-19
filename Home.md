@@ -1,7 +1,7 @@
 **Prerequisites** to initiate this corporation type, you need to have other 4 similar standalone bloody hell strong authentic corporations to do the:
 1. [Recruitment](https://en.wikipedia.org/wiki/Recruitment)/[HR](https://en.wikipedia.org/wiki/Human_resource_management) functions and 
 2. [Marketing](https://en.wikipedia.org/wiki/Marketing) functions.
-3. Specialized company in [information systems](https://en.wikipedia.org/wiki/Information_system) to establish the paper-document-system.
+3. Specialized company in [information systems](https://en.wikipedia.org/wiki/Information_system) to establish the **paper-document-system**.
 4. [C# automation for paper-document-system to manage the internal system.](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras)
 
 ***
