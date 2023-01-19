@@ -35,7 +35,7 @@ Just replace the **cube** of `software development unit` to a specialized unit r
 
 ***
 
-# Organization chart:
+# [Organization chart:](https://en.wikipedia.org/wiki/Organizational_structure)
 
 ![Organization chart](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Organization%20Chart%20%5BJava%20backend%20-%20software%20development%20specialized%20company%5D.png)
 
