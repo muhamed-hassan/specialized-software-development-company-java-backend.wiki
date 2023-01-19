@@ -12,3 +12,4 @@ Senior Stuff in their free time (no projects on hand yet) are responsible for th
 * `Senior Java Developer [Mobile Frontend]`
 * `Senior Tester [QA]`
 * `Senior System Admin [Linux Based]`
+* `Senior DevOps Engineer [Linux Based]`
