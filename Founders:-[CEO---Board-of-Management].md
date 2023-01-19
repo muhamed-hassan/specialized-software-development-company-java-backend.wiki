@@ -34,6 +34,10 @@ It's recommended to have a balanced routine which combines moderate physical con
 * With nice food AKA don't follow rumors regarding healthy foods and diet and fucken rumors. Eat/Drink what ever you like except pork and alcoholic drinks and nasty food like dead animals. 
 * Allowed animals (Cow 🐄, Sheep 🐑, Chicken 🐓, Duck 🦆) shall be slaughtered only and this is enough not be killed because it becomes a poison later to the body [BAD CHEMICAL REACTIONS]. Be clean always mate and stay safe.
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 173 ) He has only forbidden to you dead animals, blood, the flesh of swine, and that which has been dedicated to other than Allah. But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], there is no sin upon him. Indeed, Allah is Forgiving and Merciful.` [Sura Al-Baqara - Aya 173]
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 90 ) O you who have believed, indeed, intoxicants, gambling, [sacrificing on] stone alters [to other than Allah], and divining arrows are but defilement from the work of Satan, so avoid it that you may be successful. ( 91 ) Satan only wants to cause between you animosity and hatred through intoxicants and gambling and to avert you from the remembrance of Allah and from prayer. So will you not desist?` [Sura Al-Maaida - Aya 90 to Aya 91]
+
 **[`Allah`](https://en.wikipedia.org/wiki/Allah) and his [`prophets`](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam)** gives us the solution during the finite-test-period to have our dignity kept, just check the below:
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 96 ) And if only the people of the cities had believed and feared Allah, We would have opened upon them blessings from the heaven and the earth; but they denied [the messengers], so We seized them for what they were earning."` [Sura Al-A'raaf - Aya 96]
