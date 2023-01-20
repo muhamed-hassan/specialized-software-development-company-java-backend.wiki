@@ -37,6 +37,17 @@ It's recommended to have a balanced routine which combines moderate physical con
 * [Water](https://en.wikipedia.org/wiki/Water) to hydrate our [body](https://en.wikipedia.org/wiki/Human_body) well.
 * Be clean always mate and stay safe 💪 🧠.
 
+[Nutritioning](https://en.wikipedia.org/wiki/Nutrition) tips on exercise day: 
+
+* `Before exercise:` [[carbohydrates](https://en.wikipedia.org/wiki/Carbohydrate)]
+  - min 2 hours: 1 boiled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
+  - 30 mins:
+    - 1 [banana](https://en.wikipedia.org/wiki/Banana) 🍌
+    - 1 spoon of [honey](https://en.wikipedia.org/wiki/Honey) 🍯
+* `After exercise:` [recovery to build healthy [cells](https://en.wikipedia.org/wiki/Cell_(biology)))
+  - min 30 mins: shower using warm [water](https://en.wikipedia.org/wiki/Water)
+  - after that a nice meal which contains [protein](https://en.wikipedia.org/wiki/Protein) like meats ([Cow](https://en.wikipedia.org/wiki/Cattle) 🐄, [Sheep](https://en.wikipedia.org/wiki/Sheep) 🐑, [Chicken](https://en.wikipedia.org/wiki/Chicken) 🐓, [Duck](https://en.wikipedia.org/wiki/Duck) 🦆)
+
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 173 ) He has only forbidden to you dead animals, blood, the flesh of swine, and that which has been dedicated to other than Allah. But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], there is no sin upon him. Indeed, Allah is Forgiving and Merciful.` [Sura Al-Baqara - Aya 173]
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 90 ) O you who have believed, indeed, intoxicants, gambling, [sacrificing on] stone alters [to other than Allah], and divining arrows are but defilement from the work of Satan, so avoid it that you may be successful. ( 91 ) Satan only wants to cause between you animosity and hatred through intoxicants and gambling and to avert you from the remembrance of Allah and from prayer. So will you not desist?` [Sura Al-Maaida - Aya 90 to Aya 91]
