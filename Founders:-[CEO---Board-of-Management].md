@@ -34,7 +34,7 @@ Jiggling 🤮👿💩☠️👽 is one of Allah's (GOD of universe) creatures. H
 
 Faith in Allah and moderate level of physical and mental strength AKA body's energy shall be leveled up a bit mate without depending on Jiggling ☯️😑👿💩👹🦨🥢🧘‍♀️🧘‍♂️🎲🎎 YOGA SHAOLIN, just pure science. 
 
-It's recommended to have a balanced routine which combines moderate physical conditioning program to fuck this bull shit. No worries 😇:
+It's recommended to have a balanced routine which combines moderate physical conditioning program to fuck this bull shit 💩. No worries 😇:
 * Slow jogging or Slow jumping rope in the fresh air => Min 10 mins during the 2 days of the weekend.
 * You can add extra items to the program later according to the stamina of your body. 
 * Those basic items works for both biological types [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ considering the biological design differences. 
