@@ -67,7 +67,17 @@ Fight legally/ethically till you drop 💪 - Know the game rules [(System)](http
 
 `By the way: job market belongs to a country NOT the mother fuckers ancient tribes AKA investors (business owners)`
 
-`Mother fuckers ancient tribes AKA investors (business owners) are identified via some keywords in their illegal/unethical job contracts like probation-period and notice-period and job-period which is limited not made to the retirement age [60 years for both males ♂️ and females ♀️] which is an insult to a human`
+***
+
+Mother fuckers ancient tribes AKA investors (business owners) are identified via some keywords in their illegal/unethical job contracts like: 
+
+  * probation-period and 
+  * notice-period and 
+  * job-period which is limited not made to the retirement age [60 years for both males ♂️ and females ♀️] 
+
+which are insult to a human.
+
+***
 
 `FYI: Envy is mentioned in Quran as well which is a bad feeling connected to disbelievers which is considered an internal feeling that has no affect on others`
 
