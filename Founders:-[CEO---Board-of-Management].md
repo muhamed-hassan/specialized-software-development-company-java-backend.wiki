@@ -52,7 +52,7 @@ It's recommended to have a balanced routine which combines moderate physical con
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 90 ) O you who have believed, indeed, intoxicants, gambling, [sacrificing on] stone alters [to other than Allah], and divining arrows are but defilement from the work of Satan, so avoid it that you may be successful. ( 91 ) Satan only wants to cause between you animosity and hatred through intoxicants and gambling and to avert you from the remembrance of Allah and from prayer. So will you not desist?` [Sura Al-Maaida - Aya 90 to Aya 91]
 
-**[`Allah`](https://en.wikipedia.org/wiki/Allah) and his [`prophets`](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam)** gives us the solution during the finite-test-period to have our dignity kept, just check the below:
+**[`Allah`](https://en.wikipedia.org/wiki/Allah) and his [`prophets`](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam)** gives us the solution during the finite-test-period to have our [dignity](https://en.wikipedia.org/wiki/Dignity) kept, just check the below:
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 96 ) And if only the people of the cities had believed and feared Allah, We would have opened upon them blessings from the heaven and the earth; but they denied [the messengers], so We seized them for what they were earning."` [Sura Al-A'raaf - Aya 96]
 
