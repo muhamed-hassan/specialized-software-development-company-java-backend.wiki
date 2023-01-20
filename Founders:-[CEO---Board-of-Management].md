@@ -31,7 +31,7 @@ It's recommended to have a balanced routine which combines moderate physical con
 * Slow jogging or Slow jumping rope in the fresh air => Min 10 mins during the 2 days of the weekend.
 * You can add extra items to the program later according to the stamina of your body. 
 * Those basic items works for both biological types [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ considering the biological design differences. 
-* With nice food AKA don't follow rumors regarding healthy foods and diet and fucken rumors. Eat/Drink what ever you like, except [pork](https://en.wikipedia.org/wiki/Taenia_solium) ☠ and [alcoholic](https://en.wikipedia.org/wiki/Alcohol_(chemistry)) drinks ☠ and nasty food like dead animals ☠. 
+* With nice food AKA don't follow rumors regarding healthy foods and diet and fucken rumors. Eat/Drink what ever you like, except [pork](https://en.wikipedia.org/wiki/Taenia_solium) ☠ and [alcoholic drinks](https://en.wikipedia.org/wiki/Alcohol_and_health) ☠ and nasty food like dead animals ☠. 
 * Allowed [animals](https://en.wikipedia.org/wiki/Animal) ([Cow](https://en.wikipedia.org/wiki/Cattle) 🐄, [Sheep](https://en.wikipedia.org/wiki/Sheep) 🐑, [Chicken](https://en.wikipedia.org/wiki/Chicken) 🐓, [Duck](https://en.wikipedia.org/wiki/Duck) 🦆) shall be **slaughtered only** and this is enough _not be killed_ because it becomes a poison later to the [body](https://en.wikipedia.org/wiki/Human_body) [BAD CHEMICAL REACTIONS ☠]. 
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) and [Fruits](https://en.wikipedia.org/wiki/Fruit).
 * [Water](https://en.wikipedia.org/wiki/Water) to hydrate our [body](https://en.wikipedia.org/wiki/Human_body) well.
