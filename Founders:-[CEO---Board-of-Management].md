@@ -47,6 +47,7 @@ It's recommended to have a balanced routine which combines moderate physical con
 
 [Nutritioning](https://en.wikipedia.org/wiki/Nutrition) tips on exercise day: 
 
+* Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/Human_digestive_system)
 * `Before exercise:` [[carbohydrates](https://en.wikipedia.org/wiki/Carbohydrate)]
   - min 2 hours: 1 boiled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
   - 30 mins:
