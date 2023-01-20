@@ -3,7 +3,7 @@ Both CEO and [board of management](https://en.wikipedia.org/wiki/Board_of_direct
 * 1 retired security officer (military or police) is mandatory to be in the Board of Management AND
 * retired high heads in government AND 
 * retired university professors 
-  - Bring experienced software managers in the market regardless of their title temporarily till full stabilization upon declaring the vanishment of terrorists (Thieves) in the industry.
+  - Bring experienced software managers in the market first regardless of their title temporarily till full stabilization upon declaring the vanishment of terrorists (Thieves) in the industry.
 
 Who are university degree holders implicitly that know the benefits of reusing the science to preserve the peace and stability to our societies worldwide besides applying the justice if necessary [Hint: mix of them will be EXCELLENT to have a full clear vision towards the future and what should be delivered, they'll be aware about reusing universities theories wisely to solve our societies problems like automating manual-enterprise-information-systems in our case (suggested company model and required things) [AKA connected to reality not a fucken fantasy world `Illusion 😱 🍻 🎭 of ego 🤮, arrogance 🤠 and ignorance 🙄 = 🤏👎`], and also they'll have a background about what is the definition of a governing system, humanity, civilization, what does it mean to make a trade off between human lives and dirty money????]
 
