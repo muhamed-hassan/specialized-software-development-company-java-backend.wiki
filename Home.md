@@ -6,7 +6,9 @@
 
 ***
 
-Just replace the **cube** of `software development unit` to a specialized unit recruitment/hr or marketing or ... etc. The **cube replacement** represents the **`main function (activity) of the corporation`**, which means its source of income that maintains the stability of a corporation besides supporting the surrounding societies via [taxes](https://en.wikipedia.org/wiki/Tax) that are part of development given to societies managed via [governing system](https://en.wikipedia.org/wiki/Government)s and giving [internships](https://en.wikipedia.org/wiki/Internship) to the newcomers to the job market after graduation ([University](https://en.wikipedia.org/wiki/University) | [Vocational](https://en.wikipedia.org/wiki/Education)) which mimics real world experience and knowledge.
+Just replace the **cube** of `software development unit` to a specialized unit recruitment/hr or marketing or ... etc. 
+
+The **cube replacement** represents the **`main function (activity) of the corporation`**, which means its source of income that maintains the stability of a corporation besides supporting the surrounding societies via [taxes](https://en.wikipedia.org/wiki/Tax) that are part of development given to societies managed via [governing system](https://en.wikipedia.org/wiki/Government)s and giving [internships](https://en.wikipedia.org/wiki/Internship) to the newcomers to the job market after graduation ([University](https://en.wikipedia.org/wiki/University) | [Vocational](https://en.wikipedia.org/wiki/Education)) which mimics real world experience and knowledge.
 
 ***
 
