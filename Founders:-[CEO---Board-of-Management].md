@@ -52,6 +52,10 @@ We use pure science to strengthen ourselves. It's recommended to have a balanced
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) and [Fruits](https://en.wikipedia.org/wiki/Fruit).
 * [Water](https://en.wikipedia.org/wiki/Water) to hydrate your [body](https://en.wikipedia.org/wiki/Human_body) well.
 * Be clean always mate and stay safe 💪 🧠.
+* Physical conditioning references upon need:
+  - [Aerobic conditioning](https://en.wikipedia.org/wiki/Aerobic_conditioning)
+  - [Exercise](https://en.wikipedia.org/wiki/Exercise) 
+  - [Physical fitness](https://en.wikipedia.org/wiki/Physical_fitness)
 
 [Nutritioning](https://en.wikipedia.org/wiki/Nutrition) tips on exercise day: 
 
