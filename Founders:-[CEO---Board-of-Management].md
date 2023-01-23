@@ -54,6 +54,7 @@ We use pure science to strengthen ourselves. It's recommended to have a balanced
 * Allowed [animals](https://en.wikipedia.org/wiki/Animal) ([Cow](https://en.wikipedia.org/wiki/Cattle) 🐄, [Sheep](https://en.wikipedia.org/wiki/Sheep) 🐑, [Chicken](https://en.wikipedia.org/wiki/Chicken) 🐓, [Duck](https://en.wikipedia.org/wiki/Duck) 🦆) shall be **slaughtered only** and this is enough _not be killed_ because it becomes a [poison](https://en.wikipedia.org/wiki/Poison) later to the [body](https://en.wikipedia.org/wiki/Human_body) AKA => BAD [CHEMICAL REACTION](https://en.wikipedia.org/wiki/Chemical_reaction)S ☠. 
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) and [Fruits](https://en.wikipedia.org/wiki/Fruit).
 * [Water](https://en.wikipedia.org/wiki/Water) to hydrate your [body](https://en.wikipedia.org/wiki/Human_body) well.
+* [Vitamins](https://en.wikipedia.org/wiki/Vitamin).
 * Be clean always mate and stay safe 💪 🧠.
 * Physical conditioning references upon need:
   - [Aerobic conditioning](https://en.wikipedia.org/wiki/Aerobic_conditioning)
