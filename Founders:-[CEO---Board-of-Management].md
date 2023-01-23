@@ -70,8 +70,8 @@ We use pure science to strengthen ourselves. It's recommended to have a balanced
     - 1 [banana](https://en.wikipedia.org/wiki/Banana) 🍌
     - 1 spoon of [honey](https://en.wikipedia.org/wiki/Honey) 🍯
 * `After exercise:` [recovery to build healthy [cells](https://en.wikipedia.org/wiki/Cell_(biology)))
-  - min 30 mins: shower using warm [water](https://en.wikipedia.org/wiki/Water)
-  - after that a nice meal which contains [protein](https://en.wikipedia.org/wiki/Protein) like meats ([Cow](https://en.wikipedia.org/wiki/Cattle) 🐄, [Sheep](https://en.wikipedia.org/wiki/Sheep) 🐑, [Chicken](https://en.wikipedia.org/wiki/Chicken) 🐓, [Duck](https://en.wikipedia.org/wiki/Duck) 🦆)
+  - min 30 mins: shower 🚿 using warm [water](https://en.wikipedia.org/wiki/Water)
+  - after that a nice meal 🍽 which contains [protein](https://en.wikipedia.org/wiki/Protein) like meats ([Cow](https://en.wikipedia.org/wiki/Cattle) 🐄, [Sheep](https://en.wikipedia.org/wiki/Sheep) 🐑, [Chicken](https://en.wikipedia.org/wiki/Chicken) 🐓, [Duck](https://en.wikipedia.org/wiki/Duck) 🦆)
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 173 ) He has only forbidden to you dead animals, blood, the flesh of swine, and that which has been dedicated to other than Allah. But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], there is no sin upon him. Indeed, Allah is Forgiving and Merciful.` [Sura Al-Baqara - Aya 173]
 
