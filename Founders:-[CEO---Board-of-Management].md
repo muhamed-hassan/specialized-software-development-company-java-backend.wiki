@@ -36,6 +36,8 @@ Faith in Allah and moderate level of physical and mental strength AKA body's [en
 * [YOGA](https://en.wikipedia.org/wiki/Yoga) 👿 💩 ☠️ 
 * [MUDRA](https://en.wikipedia.org/wiki/Mudra) 👿 💩 ☠️ 
 * [INCANTATION](https://en.wikipedia.org/wiki/Incantation) 👿 💩 ☠️ 
+* [Astrology](https://en.wikipedia.org/wiki/Astrology) 👿 💩 ☠️
+* [Horoscope](https://en.wikipedia.org/wiki/Horoscope) 👿 💩 ☠️
 * [MANTRA](https://en.wikipedia.org/wiki/Mantra) 👿 💩 ☠️ 
 * [SHAOLIN](https://en.wikipedia.org/wiki/Shaolin_Monastery) 👿 💩 ☠️ 
 * [KUJI-IN](https://en.wikipedia.org/wiki/Kuji-in) 👿 💩 ☠️ 
