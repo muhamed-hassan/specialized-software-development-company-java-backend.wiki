@@ -42,6 +42,7 @@ Faith in Allah and moderate level of physical and mental strength AKA body's [en
 * [SHAOLIN](https://en.wikipedia.org/wiki/Shaolin_Monastery) 👿 💩 ☠️ 
 * [KUJI-IN](https://en.wikipedia.org/wiki/Kuji-in) 👿 💩 ☠️ 
 * [NINJUTSU](https://en.wikipedia.org/wiki/Ninjutsu) 👿 💩 ☠️ 
+* [PARANORMAL PHENOMENA WHICH IS NOT SUBJECT TO SCIENCE](https://en.wikipedia.org/wiki/Paranormal) 👿 💩 ☠️
 * [TIBETAN-BUDDHISM](https://en.wikipedia.org/wiki/Tibetan_Buddhism) 👿 💩 ☠️. 
 
 We use pure science to strengthen ourselves. It's recommended to have a balanced routine which combines moderate physical conditioning program to fuck this bull shit 💩. No worries 😇:
