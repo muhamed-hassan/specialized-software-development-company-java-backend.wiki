@@ -32,7 +32,7 @@ Jiggling 🤮 👿 💩 ☠️ 👽 is one of Allah's (GOD of universe) creature
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 79 ) And Pharaoh said, "Bring to me every learned magician." ( 80 ) So when the magicians came, Moses said to them, "Throw down whatever you will throw." ( 81 ) And when they had thrown, Moses said, "What you have brought is [only] magic. Indeed, Allah will expose its worthlessness. Indeed, Allah does not amend the work of corrupters. ( 82 ) And Allah will establish the truth by His words, even if the criminals dislike it."` [Sura Yunus - Aya 79 to Aya 82]
 
-Faith in Allah and moderate level of physical and mental strength AKA body's [energy](https://en.wikipedia.org/wiki/Energy) shall be leveled-up a bit mate without depending on Jiggling ☯️ 😑 👿 💩 👹 🐲 🀄 🥢 🧘‍♀️ 🧘‍♂️ 🎲 🎎 🗿 which has a lot of prohibited ILLEGAL acts like:
+Faith in Allah and moderate level of physical 💪 and mental 🧠 strength AKA body's [energy](https://en.wikipedia.org/wiki/Energy) shall be leveled-up a bit mate without depending on Jiggling ☯️ 😑 👿 💩 👹 🐲 🀄 🥢 🧘‍♀️ 🧘‍♂️ 🎲 🎎 🗿 which has a lot of prohibited ILLEGAL acts like:
 * [YOGA](https://en.wikipedia.org/wiki/Yoga) 👿 💩 ☠️ 
 * [MUDRA](https://en.wikipedia.org/wiki/Mudra) 👿 💩 ☠️ 
 * [INCANTATION](https://en.wikipedia.org/wiki/Incantation) 👿 💩 ☠️ 
