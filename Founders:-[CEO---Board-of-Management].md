@@ -45,7 +45,11 @@ Faith in Allah and moderate level of physical and mental strength AKA body's [en
 * [PARANORMAL PHENOMENA WHICH IS NOT SUBJECT TO SCIENCE](https://en.wikipedia.org/wiki/Paranormal) 👿 💩 ☠️
 * [TIBETAN-BUDDHISM](https://en.wikipedia.org/wiki/Tibetan_Buddhism) 👿 💩 ☠️. 
 
-We use pure science to strengthen ourselves. It's recommended to have a balanced routine which combines moderate physical conditioning program to fuck this bull shit 💩. No worries 😇:
+We use pure science to strengthen 💪 🧠 ourselves. 
+
+It's recommended to have a balanced routine which combines moderate physical conditioning program to fuck this bull shit 💩. No worries mates 😇.
+
+Balanced routine example:
 * Slow jogging or Slow jumping rope in the fresh air
   - Min 10 mins during the 2 days of the weekend.
 * You can add extra items to the program later according to the stamina of your body. 
