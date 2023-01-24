@@ -88,9 +88,13 @@ Balanced routine example:
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 96 ) And if only the people of the cities had believed and feared Allah, We would have opened upon them blessings from the heaven and the earth; but they denied [the messengers], so We seized them for what they were earning."` [Sura Al-A'raaf - Aya 96]
 
-Fight legally/ethically till you drop 💪 - Know the game rules [(System)](https://en.wikipedia.org/wiki/Government) to vanish them effectively.
+Fight **legally/ethically** till you drop 💪 🧠. Know the game rules [(System)](https://en.wikipedia.org/wiki/Government) to vanish them effectively.
 
-`By the way: job market belongs to a country NOT the mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA investors (business owners)`
+***
+
+**By the way:** 
+* Job market belongs to a country because it use it to manage its [economy](https://en.wikipedia.org/wiki/Economy) effectively NOT the mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA investors (business owners)
+* Governmental entities (used to manage people life's effectively per country) is different than business entities (used for society development as salary per citizen and taxes as a result).
 
 ***
 
