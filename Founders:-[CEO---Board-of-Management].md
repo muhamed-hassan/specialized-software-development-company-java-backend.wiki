@@ -42,6 +42,7 @@ Faith in Allah and moderate level of physical 💪 and mental 🧠 strength AKA 
 * [SHAOLIN](https://en.wikipedia.org/wiki/Shaolin_Monastery) 👿 💩 ☠️ 
 * [KUJI-IN](https://en.wikipedia.org/wiki/Kuji-in) 👿 💩 ☠️ 
 * [NINJUTSU](https://en.wikipedia.org/wiki/Ninjutsu) 👿 💩 ☠️ 
+* Supernatural signs: [S1](https://en.wikipedia.org/wiki/Magic_(supernatural)), [S2](https://en.wikipedia.org/wiki/Magical_thinking) and [S3](https://en.wikipedia.org/wiki/Magic_(illusion)) 
 * [PARANORMAL PHENOMENA WHICH IS NOT SUBJECT TO SCIENCE](https://en.wikipedia.org/wiki/Paranormal) 👿 💩 ☠️
 * [TIBETAN-BUDDHISM](https://en.wikipedia.org/wiki/Tibetan_Buddhism) 👿 💩 ☠️. 
 
