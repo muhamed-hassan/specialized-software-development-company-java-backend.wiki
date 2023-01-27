@@ -9,7 +9,7 @@ Who are university degree holders implicitly that know the benefits of reusing t
 
 Mix of them will be **EXCELLENT** to have a full clear vision towards the future and what should be delivered, they'll be aware about reusing universities theories wisely to solve our societies problems like automating manual-enterprise-information-systems in our case.
 
-Suggested company model and required things AKA connected to reality not a fucken fantasy world `Illusion 😱 🍻 🎭 of ego 🤮, arrogance 🤠 and ignorance 🙄 = 🤏👎`, and also they'll have a background about what is the definition of a governing system, humanity, civilization, what does it mean to make a trade off between human lives and dirty money????
+**Suggested company model** and required things AKA connected to reality not a fucken fantasy world `Illusion 😱 🍻 🎭 of ego 🤮, arrogance 🤠 and ignorance 🙄 = 🤏👎`, and also they'll have a background about what is the definition of a governing system, humanity, civilization, what does it mean to make a trade off between human lives and dirty money????
 
 ***
 
