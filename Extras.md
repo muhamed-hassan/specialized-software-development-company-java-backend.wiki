@@ -11,3 +11,5 @@
 * [Windows Server](https://en.wikipedia.org/wiki/Windows_Server)
 
 * [SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server)
+
+* **NO Planned** [Message Broker](https://en.wikipedia.org/wiki/Message_broker) HERE since the beginning, However we depend on [Sun Technologies](https://en.wikipedia.org/wiki/Sun_Microsystems) to fit our business needs according to our use cases on hand.
