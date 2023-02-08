@@ -81,7 +81,7 @@ Mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_people
 
 which are insult to a human.
 
-Also there is nothing called `invention` which is based on ignorance in private, however the proper name is **re-use the theory wisely**.
+Also there is nothing called `invention` which is based on ignorance 🤐 🤤 🤓 🤡 🤖 👾 🙀 in private, however the proper name is **re-use the theory wisely 🤔 🧠 ✍ 📚**.
 
 ***
 
