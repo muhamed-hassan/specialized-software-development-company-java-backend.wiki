@@ -81,6 +81,8 @@ Mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_people
 
 which are insult to a human.
 
+Also there is nothing called `invention` which is based on ignorance in private, however the proper name is **re-use the theory wisely**.
+
 ***
 
 `FYI: Envy is mentioned in Quran as well which is a bad feeling connected to disbelievers which is considered an internal feeling that has no affect on others`
