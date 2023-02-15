@@ -68,7 +68,18 @@ Fight **legally/ethically** till you drop 💪 🧠. Know the game rules [(Syste
 * `Job market` belongs to a country because it use it to manage its [economy](https://en.wikipedia.org/wiki/Economy) effectively NOT the mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA investors (business owners)
   - `Job market` contains:
     - Governmental entities
-    - Economical entities
+      - ministries,
+      - security authorities as military and police,
+      - postal offices,
+      - central bank,
+      - stocks market,
+      - judicial system,
+      - hospitals,
+      - educational system as universities, vocational education, elementary education,
+      - ... etc
+    - Economical entities (defined as an organization who issues stocks into stocks market to stabilize a country's economy as it's currency in the global market)
+      - banks
+      - ... etc
 * A country has `2 types` of entities:
   - Governmental entities that is used to manage people life's effectively
   - Business entities that used for society development as salary per citizen and taxes as a result which are considered as an economical entities to stabilizes a country not as [sex-shops in the meantime who belongs to one person and call themselves company](https://en.wikipedia.org/wiki/Prostitution) which is considered as a terror targets worldwide.
