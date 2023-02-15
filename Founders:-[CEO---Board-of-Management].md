@@ -67,18 +67,18 @@ Fight **legally/ethically** till you drop 💪 🧠. Know the game rules [(Syste
 **By the way:** 
 * `Job market` belongs to a country because it use it to manage its [economy](https://en.wikipedia.org/wiki/Economy) effectively NOT the mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA investors (business owners)
   - `Job market` contains:
-    - Governmental entities
-      - ministries,
-      - security authorities as military and police,
-      - postal offices,
-      - central bank,
-      - stocks market,
-      - judicial system,
-      - hospitals,
-      - educational system as universities, vocational education, elementary education,
+    - [Governmental](https://en.wikipedia.org/wiki/Government) entities
+      - [ministries](https://en.wikipedia.org/wiki/Ministry_(collective_executive)) 🏬 regardless of each specialization,
+      - security authorities as ( [military](https://en.wikipedia.org/wiki/Military) and [police](https://en.wikipedia.org/wiki/Police) 👮 🕵 🚒 🚓 🚨 ),
+      - [postal offices](https://en.wikipedia.org/wiki/Post_office) 🏤 📪 📮 ✉ 📦,
+      - [central bank](https://en.wikipedia.org/wiki/Central_bank) 🏦,
+      - [stocks market](https://en.wikipedia.org/wiki/Stock_market) 💱 📈 📉 📊,
+      - [judicial system](https://en.wikipedia.org/wiki/Judiciary) 🏛 ⚖️ 📝 📚,
+      - [hospitals](https://en.wikipedia.org/wiki/Hospital) 🏥 🚑,
+      - [educational system](https://en.wikipedia.org/wiki/Education) 📚 📝 🧠 ✍ as ( [universities](https://en.wikipedia.org/wiki/University), [vocational education](https://en.wikipedia.org/wiki/Vocational_education), elementary education ),
       - ... etc
-    - Economical entities (defined as an organization who issues stocks into stocks market to stabilize a country's economy as it's currency in the global market)
-      - banks
+    - [Economical](https://en.wikipedia.org/wiki/Economy) entities (defined as a standalone organization who issues stocks into [stocks market](https://en.wikipedia.org/wiki/Stock_market) to stabilize a country's economy as it's currency in the global market)
+      - [bank](https://en.wikipedia.org/wiki/Bank)s 🏦
       - ... etc
 * A country has `2 types` of entities:
   - Governmental entities that is used to manage people life's effectively
