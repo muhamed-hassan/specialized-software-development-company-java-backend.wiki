@@ -65,7 +65,7 @@ Fight **legally/ethically** till you drop 💪 🧠. Know the game rules [(Syste
 ***
 
 **By the way:** 
-* `Job market` belongs to a country because it use it to manage its [economy](https://en.wikipedia.org/wiki/Economy) effectively NOT the mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA investors (business owners)
+* `Job market` belongs to a [country](https://en.wikipedia.org/wiki/Country) because it use it to manage its [economy](https://en.wikipedia.org/wiki/Economy) effectively NOT the mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA investors (business owners)
   - `Job market` contains:
     - [Governmental](https://en.wikipedia.org/wiki/Government) entities
       - [ministries](https://en.wikipedia.org/wiki/Ministry_(collective_executive)) 🏬 regardless of each specialization,
@@ -77,12 +77,12 @@ Fight **legally/ethically** till you drop 💪 🧠. Know the game rules [(Syste
       - [hospitals](https://en.wikipedia.org/wiki/Hospital) 🏥 🚑,
       - [educational system](https://en.wikipedia.org/wiki/Education) 📚 📝 🧠 ✍ as ( [universities](https://en.wikipedia.org/wiki/University), [vocational education](https://en.wikipedia.org/wiki/Vocational_education), elementary education ),
       - ... etc
-    - [Economical](https://en.wikipedia.org/wiki/Economy) entities (defined as a standalone organization who issues stocks into [stocks market](https://en.wikipedia.org/wiki/Stock_market) to stabilize a country's economy as it's currency in the global market)
+    - [Economical](https://en.wikipedia.org/wiki/Economy) entities (defined as a standalone organization who issues stocks into [stocks market](https://en.wikipedia.org/wiki/Stock_market) to stabilize a [country](https://en.wikipedia.org/wiki/Country)'s economy as it's currency in the global market)
       - [bank](https://en.wikipedia.org/wiki/Bank)s 🏦
       - ... etc
-* A country has `2 types` of entities:
+* A [country](https://en.wikipedia.org/wiki/Country) has `2 types` of entities:
   - Governmental entities that is used to manage people life's effectively
-  - Business entities that used for society development as salary per citizen and taxes as a result which are considered as an economical entities to stabilizes a country not as [sex-shops in the meantime who belongs to one person and call themselves company](https://en.wikipedia.org/wiki/Prostitution) which is considered as a terror targets worldwide.
+  - Business entities that used for society development as salary per citizen and taxes as a result which are considered as an economical entities to stabilizes a [country](https://en.wikipedia.org/wiki/Country) not as [sex-shops in the meantime who belongs to one person and call themselves company](https://en.wikipedia.org/wiki/Prostitution) which is considered as a terror targets worldwide.
     - banks for instance and its organizational chart can be enhanced further using same cubes way of thinking which will do cost reduction at the end effectively.
 
 ***
@@ -103,11 +103,11 @@ Also there is nothing called `invention` which is based on ignorance 🤐 🤤 �
 
 ***
 
-Not a public one because it'll bring a country fucken down on its knees, because the main priority is fighting crimes whether using [`military or police forces`](https://en.wikipedia.org/wiki/Special_forces) 🤜 🕳 to protect people and their belongings. Governing systems spent suitable time in raising wise good citizens, so it's time after graduation to solve the society's issues in a standalone manner with a little push during the stabilization phase but with continuous support to the society from this standalone model like unemployment and connecting university grads to the reality not a fucken fantasy world as our case now 🙄
+Not a public one because it'll bring a [country](https://en.wikipedia.org/wiki/Country) fucken down on its knees, because the main priority is fighting crimes whether using [`military or police forces`](https://en.wikipedia.org/wiki/Special_forces) 🤜 🕳 to protect people and their belongings. Governing systems spent suitable time in raising wise good citizens, so it's time after graduation to solve the society's issues in a standalone manner with a little push during the stabilization phase but with continuous support to the society from this standalone model like unemployment and connecting university grads to the reality not a fucken fantasy world as our case now 🙄
 
 ***
 
-Just think about the future, How many industry will be revolutionized due to the wise usage of universities theories and governance regarding the wise usage of country's infrastructure and resources. 
+Just think about the future, How many industry will be revolutionized due to the wise usage of universities theories and governance regarding the wise usage of [country](https://en.wikipedia.org/wiki/Country)'s infrastructure and resources. 
 
 ***
 
