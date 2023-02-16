@@ -95,6 +95,8 @@ Mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_people
 
 which are insult to a human.
 
+***
+
 Also there is nothing called [`invention 🤪`](https://en.wikipedia.org/wiki/Joker_(character)) which is based on [ignorance 🤐 🤤 🤓 🤡 🤖 👾 🙀](https://en.wikipedia.org/wiki/Uncontacted_peoples) in [`PRIVATE`](https://en.wikipedia.org/wiki/Prostitution), however the proper name is **re-use the theory wisely 🤔 🧠 ✍ 📚**.
 
 ***
