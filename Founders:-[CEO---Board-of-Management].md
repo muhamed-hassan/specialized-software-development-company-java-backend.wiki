@@ -77,7 +77,7 @@ Fight **legally/ethically** till you drop 💪 🧠. Know the game rules [(Syste
       - [hospitals](https://en.wikipedia.org/wiki/Hospital) 🏥 🚑,
       - [educational system](https://en.wikipedia.org/wiki/Education) 📚 📝 🧠 ✍ as ( [universities](https://en.wikipedia.org/wiki/University), [vocational education](https://en.wikipedia.org/wiki/Vocational_education), elementary education ),
       - ... etc
-    - [Economical](https://en.wikipedia.org/wiki/Economy) entities (defined as a standalone organization who issues stocks into [stocks market](https://en.wikipedia.org/wiki/Stock_market) to stabilize a [country](https://en.wikipedia.org/wiki/Country)'s economy as it's [currency 💱 💵 💶 💷 💰](https://en.wikipedia.org/wiki/Currency) in the global market)
+    - [Economical](https://en.wikipedia.org/wiki/Economy) entities which defined as a standalone organization who issues stocks into [stocks market](https://en.wikipedia.org/wiki/Stock_market) to stabilize a [country](https://en.wikipedia.org/wiki/Country)'s economy as it's [currency 💱 💵 💶 💷 💰](https://en.wikipedia.org/wiki/Currency) in the global market to raise the value of its currency upon wise management
       - [bank](https://en.wikipedia.org/wiki/Bank)s 🏦
       - ... etc
 * A [country](https://en.wikipedia.org/wiki/Country) has `2 types` of entities:
