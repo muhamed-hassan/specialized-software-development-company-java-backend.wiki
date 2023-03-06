@@ -14,3 +14,9 @@
 * [SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server)
 
 * **NO Planned** [Message Broker](https://en.wikipedia.org/wiki/Message_broker) HERE since the beginning, However we depend on [Sun Technologies](https://en.wikipedia.org/wiki/Sun_Microsystems) to fit our business needs according to our use cases on hand.
+
+***
+
+### Purpose:
+* Used to automate a manual-information-system AKA the legal paper-document-system who has a known load of users in advance as the definition of its runtime.
+* Employees and internal systems.
