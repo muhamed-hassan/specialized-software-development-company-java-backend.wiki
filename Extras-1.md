@@ -23,7 +23,7 @@
 ***
 ***
 # Warning: ⚠ ⛔ 🛡 🚫 ☢ ☣ ❌
-[**Robotics 🔫 🎠 🥋 🐷 👽 👾 🤖 🙀**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/funny-comics) field is for mother fuckers who like sex-toys because it has no useful application in real life scenarios. 
+[**Robotics/Mechatronics 🔫 🎠 🥋 🐷 👽 👾 🤖 🙀**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/funny-comics) field is for mother fuckers who like sex-toys because it has no useful application in real life scenarios. 
 
 [**Heroes 🤔 🤣**](https://www.youtube.com/watch?v=1onjKMGZj2M)
 
