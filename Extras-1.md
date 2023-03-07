@@ -25,6 +25,7 @@
 # Warning: ⚠ ⛔ 🛡 🚫 ☢ ☣ ❌
 [**Robotics 🔫 🎠 🥋 🐷 👽 👾 🤖 🙀**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/funny-comics) field is for mother fuckers who like sex-toys because it has no useful application in real life scenarios. 
 
+* [Intro](https://www.youtube.com/watch?v=rg7ln3q_NBE)
 * [Sample 0](https://www.youtube.com/watch?v=Uu9aa-cgJ0w)
 * [Sample 1](https://www.youtube.com/watch?v=NR32ULxbjYc)
 * [Sample 2](https://www.youtube.com/watch?v=XNAKl_D2gxc)
