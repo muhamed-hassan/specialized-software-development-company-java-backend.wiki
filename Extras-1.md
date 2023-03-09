@@ -47,3 +47,5 @@
 [Bad Marriage](https://youtu.be/zut_9bCKJUo)
 
 [Mad Scientist Sample](https://www.youtube.com/watch?v=FvTwxXTaISQ)
+
+[Power rangers fagots in IT/Software Companies](https://youtu.be/MhPMdUiFREY)
