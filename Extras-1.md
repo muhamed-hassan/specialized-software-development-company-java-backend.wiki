@@ -54,6 +54,6 @@
 
 ***
 
-# Bad example ❌ to girls in reality:
+# Girls, This is a Bad example ❌ in reality:
 
 ![wp8207005](https://user-images.githubusercontent.com/17825804/224534293-7f7e56aa-78ce-4e30-adf6-73122822b4e8.png)
