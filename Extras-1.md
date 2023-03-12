@@ -51,3 +51,9 @@
 [Power rangers fagots in IT/Software Companies](https://youtu.be/MhPMdUiFREY)
 
 [Invincible Cats](https://youtu.be/YaEG2aWJnZ8)
+
+***
+
+# Bad example ❌ to girls in reality:
+
+![wp8207005](https://user-images.githubusercontent.com/17825804/224534293-7f7e56aa-78ce-4e30-adf6-73122822b4e8.png)
