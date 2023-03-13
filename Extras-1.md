@@ -65,6 +65,9 @@
 * [أشخاص هوائية غير مستقرة نفسيأ بدون أصل أو ثوابت ومبادئهم فى الحياة مثل المجرمين والإرهابيين لأن أهوائهم وغرائزهم هى التى تحكمهم](https://youtu.be/eeQWKNhFfPQ)
   - معناه أنهم غير خاضعين لنظم وقوانين الدول كلها
   - They have a mental disease called [**Immature_personality_disorder**](https://en.wikipedia.org/wiki/Immature_personality_disorder). When have 2 choices good and bad, then why you choose bad choice and still insisting on it.
+  - [Unknown kid 0](https://youtu.be/PUdyuKaGQd4)
+  - [Unknown kid 1](https://youtu.be/nZscnUakuJw)
+
 ***
 
 # Girls, This is a Bad example ❌ in reality:
