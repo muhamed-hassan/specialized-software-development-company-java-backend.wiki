@@ -57,6 +57,7 @@
 * [Barbie Toys 😹 👓 👠 ⛑ 👗 👛 💄 💍 🎈 🎀 🎠](https://youtu.be/QQSL2oQtNAQ)
 * [Gang 😼 😼 😼](https://youtu.be/x6AmHkGQO-U)
 * [Gladiators 👻 💩 🙈 🙉 🙊 👎 🏆 🥋](https://youtu.be/-c1zYBeP6ms)
+* [Sharshou7a with load voice](https://youtu.be/C4GGx--QFr8)
 
 ***
 
