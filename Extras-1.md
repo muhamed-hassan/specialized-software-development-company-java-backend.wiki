@@ -54,7 +54,7 @@
 * [Sample in action 🙀 🤡](https://youtu.be/P6hy-y_L7Vk)
 * [Wow 😼, Super Cat made to conquer 🤜 the world. 🤔](https://youtu.be/62T5bPlmdLA)
 * [Time Machine 🤣](https://youtu.be/lq9hzALa4Po)
-* [Barbie Toys](https://youtu.be/QQSL2oQtNAQ)
+* [Barbie Toys 😹 👓 👠 ⛑ 👗 👛 💄 💍 🎈 🎀 🎠](https://youtu.be/QQSL2oQtNAQ)
 
 ***
 
