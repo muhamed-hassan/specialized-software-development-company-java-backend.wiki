@@ -76,6 +76,7 @@
     - [A7la 3goul](https://youtu.be/jhJxtb0beEQ)
     - [Barbarians](https://youtu.be/8dQkhb2_WF0)
     - [Barbarians part 2](https://youtu.be/tQxyOS9IeK8)
+    - [Barbarians part 3](https://youtu.be/TH370egHXAw)
 
 ***
 
