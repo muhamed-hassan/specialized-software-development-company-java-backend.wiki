@@ -24,6 +24,8 @@ Sad illegal reality across the globe 🗺 which get evaporated via `SPECIAL-FORC
 
 * [Sample 10](https://youtu.be/8XF4sCV6aUY)
 
+Wow, [Super Soldiers Program 😻](https://youtu.be/J7SGTP_1mLE) to bring ladies to the battle prepared well to cry effectively on their dead bodies.
+
 ***
 ![The-Devil-Samurai-Japan-Graphics-13102951-1](https://user-images.githubusercontent.com/17825804/226586082-97431fe0-1640-4785-a30b-3be2e9ded5de.jpg)
 ![wQD7qjugshTtNdHB59AGJg](https://user-images.githubusercontent.com/17825804/226586097-09d59ed6-e691-4c22-8195-3bd48392b041.jpg)
