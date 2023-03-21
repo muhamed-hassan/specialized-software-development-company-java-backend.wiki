@@ -32,7 +32,7 @@ FYI: Those [mother fuckers terrorists](https://github.com/muhamed-hassan/product
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 36 ) And whoever is blinded from remembrance of the Most Merciful - We appoint for him a devil, and he is to him a companion.` [Sura Az-Zukhruf - Aya 36]
 
-Those devils 😈 are fucken bombs 💣 from [god](https://en.wikipedia.org/wiki/Allah) to them to continue their shit 💩 in their life time before seeing the hell 🔥 during it via us as civilized societies across the globe using the BRUTE-FORCE of #security_authorities upon identification 😇.
+Those devils 😈 are fucken bombs 💣 from [god](https://en.wikipedia.org/wiki/Allah) to them to continue their shit 💩 in their life time before seeing the hell 🔥 during it via us as civilized societies across the [globe](https://en.wikipedia.org/wiki/Earth) using the BRUTE-FORCE of #security_authorities upon identification 😇.
 
 ***
 
