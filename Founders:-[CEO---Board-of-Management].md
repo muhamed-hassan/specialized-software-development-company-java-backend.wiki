@@ -98,7 +98,7 @@ which are insult to a human.
 
 ***
 
-Also there is nothing called [`invention 🤪`](https://en.wikipedia.org/wiki/Joker_(character)) which is based on [ignorance 🤐 🤤 🤓 🤡 🤖 👾 🙀](https://en.wikipedia.org/wiki/Uncontacted_peoples) in [`PRIVATE`](https://en.wikipedia.org/wiki/Prostitution), however the proper name is **re-use the theory wisely 🤔 🧠 ✍ 📚**.
+Also there is nothing called [`invention 🤪`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) which is based on [ignorance 🤐 🤤 🤓 🤡 🤖 👾 🙀](https://en.wikipedia.org/wiki/Uncontacted_peoples) in [`PRIVATE`](https://en.wikipedia.org/wiki/Prostitution), however the proper name is **re-use the theory wisely 🤔 🧠 ✍ 📚**.
 
 ***
 
