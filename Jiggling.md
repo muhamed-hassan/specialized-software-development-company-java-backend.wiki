@@ -27,6 +27,15 @@ Sad illegal reality across the globe 🗺 which get evaporated via `SPECIAL-FORC
 Wow, [Super Soldiers Program 😻](https://youtu.be/J7SGTP_1mLE) to bring ladies 🐷 🥦 to the battle prepared well to cry 😣 😯 😭 effectively on their dead bodies.
 
 ***
+
+FYI: Those mother fuckers terrorists who are not subject to any rules or laws that belongs to any governing system have no choice to deal with devils to teach them jiggling to achieve their nasty plans to conquer the world and challenge the god.
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 36 ) And whoever is blinded from remembrance of the Most Merciful - We appoint for him a devil, and he is to him a companion.` [Sura Az-Zukhruf - Aya 36]
+
+Those devils are fucken bombs from god to them to continue their shit in their life time before seeing the hell during it.
+
+***
+
 ![The-Devil-Samurai-Japan-Graphics-13102951-1](https://user-images.githubusercontent.com/17825804/226586082-97431fe0-1640-4785-a30b-3be2e9ded5de.jpg)
 ![wQD7qjugshTtNdHB59AGJg](https://user-images.githubusercontent.com/17825804/226586097-09d59ed6-e691-4c22-8195-3bd48392b041.jpg)
 
