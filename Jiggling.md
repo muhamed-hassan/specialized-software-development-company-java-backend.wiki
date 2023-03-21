@@ -1,1 +1,8 @@
-TODO...
+# Crazy parents who used to ask for some services from witchers 🧙‍♂️ 🤢 😈 🤡 💩 😻 👎 🤮 🐷 🐭 🎃 🥋 ⚠ 🛡 ⛔
+
+* [Sample 0](https://www.youtube.com/watch?v=wpqnmT4Sxzk)
+
+* [Sample 1](https://www.youtube.com/playlist?list=PLHbd0AdnzwrhhwsLNmYGuT9aXo2d-xx8p)
+
+* [Sample 2](https://youtu.be/_qWc5wjp0rU)
+
