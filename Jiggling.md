@@ -28,11 +28,11 @@ Wow, [Super Soldiers Program 😻](https://youtu.be/J7SGTP_1mLE) to bring ladies
 
 ***
 
-FYI: Those mother fuckers terrorists who are not subject to any rules or laws that belongs to any governing system have no choice to deal with devils to teach them jiggling to achieve their nasty plans to conquer the world and challenge the god.
+FYI: Those mother fuckers terrorists who are not subject to any rules or laws that belongs to any governing system have no choice to deal with devils to teach them jiggling to achieve their nasty plans to conquer the world and challenge the [god](https://en.wikipedia.org/wiki/Allah).
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 36 ) And whoever is blinded from remembrance of the Most Merciful - We appoint for him a devil, and he is to him a companion.` [Sura Az-Zukhruf - Aya 36]
 
-Those devils are fucken bombs from god to them to continue their shit in their life time before seeing the hell during it.
+Those devils are fucken bombs from [god](https://en.wikipedia.org/wiki/Allah) to them to continue their shit in their life time before seeing the hell during it.
 
 ***
 
