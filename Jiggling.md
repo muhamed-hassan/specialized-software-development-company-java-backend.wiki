@@ -28,7 +28,7 @@ Wow, [Super Soldiers Program 😻](https://youtu.be/J7SGTP_1mLE) to bring ladies
 
 ***
 
-FYI: Those mother fuckers terrorists who are not subject to any rules or laws that belongs to any [governing system](https://en.wikipedia.org/wiki/Government) have no choice to deal with devils 😈 to teach them jiggling to achieve their nasty plans to conquer the world and challenge the [god](https://en.wikipedia.org/wiki/Allah).
+FYI: Those [mother fuckers terrorists](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who are not subject to any rules or laws that belongs to any [governing system](https://en.wikipedia.org/wiki/Government) have no choice to deal with devils 😈 to teach them jiggling to achieve their nasty plans to conquer the world and challenge the [god](https://en.wikipedia.org/wiki/Allah).
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 36 ) And whoever is blinded from remembrance of the Most Merciful - We appoint for him a devil, and he is to him a companion.` [Sura Az-Zukhruf - Aya 36]
 
