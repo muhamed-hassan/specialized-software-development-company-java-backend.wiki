@@ -1,5 +1,7 @@
 # Crazy parents who used to ask for some services from witchers 🧙‍♂️ 🤢 😈 🤡 💩 😻 👎 🤮 🐷 🐭 🎃 🥋 ⚠ 🛡 ⛔
 
+Sad illegal reality across the globe 🗺 which get evaporated via `SPECIAL-FORCES` upon identification.
+
 * [Sample 0](https://www.youtube.com/watch?v=wpqnmT4Sxzk)
 
 * [Sample 1](https://www.youtube.com/playlist?list=PLHbd0AdnzwrhhwsLNmYGuT9aXo2d-xx8p)
