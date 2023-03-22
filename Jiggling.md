@@ -52,6 +52,10 @@ Thanks GOD. Jiggling can not be taught online, because those fucken families who
 
 ***
 
+[Solution 🔋 🧠 💪 ✅ 💯](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D#faith-in-allah-and-moderate-level-of-physical--and-mental--strength-aka-bodys-energy-shall-be-leveled-up-a-bit-mate-without-depending-on-jiggling-%EF%B8%8F--------%EF%B8%8F-%EF%B8%8F----which-has-a-lot-of-prohibited-illegal-acts-like)
+
+***
+
 ![The-Devil-Samurai-Japan-Graphics-13102951-1](https://user-images.githubusercontent.com/17825804/226586082-97431fe0-1640-4785-a30b-3be2e9ded5de.jpg)
 
 ![characteristics-of-demons](https://user-images.githubusercontent.com/17825804/226806022-b1449f35-e597-468f-bfae-19cdbe541892.jpg)
