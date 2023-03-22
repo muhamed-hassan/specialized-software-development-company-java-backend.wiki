@@ -70,7 +70,7 @@ Those devils 😈 are fucken bombs 💣 from [god](https://en.wikipedia.org/wiki
 
 ![MM14997](https://user-images.githubusercontent.com/17825804/226586217-821e3be1-34ed-4189-87ac-d3c2b60250be.jpg)
 
-![oni-japanese-devil-mask-illustration-eps-10-free-vector](https://user-images.githubusercontent.com/17825804/226586264-0208f650-4351-4b73-b5e0-45d7b6e9566f.png)
+![Kobo_Daishi_Practicing_the_Tantra,_with_Demon_and_Wolf,_by_Hokusai](https://user-images.githubusercontent.com/17825804/226806818-402548e4-06e0-4fff-b9d2-42adcd3eb150.jpg)
 
 ![pp,840x830-pad,1000x1000,f8f8f8 (1)](https://user-images.githubusercontent.com/17825804/226586270-8d39372c-bce5-418f-973c-5d74b9e33a00.jpg)
 
