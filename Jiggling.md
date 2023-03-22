@@ -54,7 +54,7 @@ Those devils 😈 are fucken bombs 💣 from [god](https://en.wikipedia.org/wiki
 
 ![photo-1575844261401-d69721eb5044](https://user-images.githubusercontent.com/17825804/226806278-0f91cd75-3c08-4952-83d5-fcb1a5434685.png)
 
-![guo-joker-1](https://user-images.githubusercontent.com/17825804/226586119-14f5aa7d-a7b6-44fe-a64a-2cea35c7e214.jpg)
+![shutterstock-767689357-1-scaled](https://user-images.githubusercontent.com/17825804/226806607-d80132bc-48f5-4cc1-ba2e-8fc9e40b8ca7.png)
 
 ![halloween-folklore-devil-getty-173469109](https://user-images.githubusercontent.com/17825804/226586123-3f3277e1-a8a9-44fc-9527-00eb1c48caca.jpg)
 
