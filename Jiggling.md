@@ -52,7 +52,7 @@ Thanks GOD. Jiggling can not be taught online, because those fucken families who
 
 ***
 
-[Solution 🔋 🧠 💪 ✅ 💯](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D#faith-in-allah-and-moderate-level-of-physical--and-mental--strength-aka-bodys-energy-shall-be-leveled-up-a-bit-mate-without-depending-on-jiggling-%EF%B8%8F--------%EF%B8%8F-%EF%B8%8F----which-has-a-lot-of-prohibited-illegal-acts-like)
+[**`Solution 🔋 🧠 💪 ✅ 💯`**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D#faith-in-allah-and-moderate-level-of-physical--and-mental--strength-aka-bodys-energy-shall-be-leveled-up-a-bit-mate-without-depending-on-jiggling-%EF%B8%8F--------%EF%B8%8F-%EF%B8%8F----which-has-a-lot-of-prohibited-illegal-acts-like)
 
 ***
 
