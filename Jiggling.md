@@ -112,3 +112,12 @@ Thanks GOD. Jiggling can not be taught online, because those fucken families who
 
 ![2313772998](https://user-images.githubusercontent.com/17825804/226866430-1bc5247c-55bf-47ea-93e5-8c97b027fc7f.jpg)
 
+![81kw+KM9HmL](https://user-images.githubusercontent.com/17825804/226869213-19c61fbe-b3f0-4aba-9184-66aa57e0a0c4.jpg)
+
+![chakras](https://user-images.githubusercontent.com/17825804/226869235-33140f56-b3b8-4683-94a5-6a13ddec8d59.jpg)
+
+![Sapta_Chakra,_1899_(cropped)](https://user-images.githubusercontent.com/17825804/226869257-b8db3019-c839-4685-8a6e-f412063b8fc7.jpg)
+
+![The-Ultimate-Guide-to-Chakras---Colors_-Symbols_-Glands_-_-Meanings_0652057b-20bc-4f3b-a97d-1c39d41de518](https://user-images.githubusercontent.com/17825804/226869287-7289a785-41a9-4ce6-b71b-66e2994da760.png)
+
+![1_ad8ac55f-b7ef-492a-a104-ef8f32b670b2_1200x1200](https://user-images.githubusercontent.com/17825804/226869297-52b2121d-9640-4a43-a44b-296fc3e837c1.png)
