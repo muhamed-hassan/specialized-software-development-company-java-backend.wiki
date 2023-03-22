@@ -106,3 +106,9 @@ Thanks GOD. Jiggling can not be taught online, because those fucken families who
 
 ![maxresdefault](https://user-images.githubusercontent.com/17825804/226838542-17ce0505-465b-4731-b5f0-ffc8e2c5e568.jpg)
 
+![Liang-Style Post-Heaven-Trigrams -Correspondances-1024x1016](https://user-images.githubusercontent.com/17825804/226866359-16fc58b9-dd3c-4e03-a1bb-105bcaa01c9b.jpg)
+
+![2064-1](https://user-images.githubusercontent.com/17825804/226866367-fade6583-3729-4008-8511-0af2d193c7ea.png)
+
+![2313772998](https://user-images.githubusercontent.com/17825804/226866430-1bc5247c-55bf-47ea-93e5-8c97b027fc7f.jpg)
+
