@@ -32,6 +32,8 @@ Sad illegal reality across the globe 🗺 which get evaporated via `SPECIAL-FORC
 
 * [Sample 14 ⛩ ☯ 🎎 🐲](https://youtu.be/QHT0-HYp-Mw)
 
+* [Sample 14 ⛩ ☯ 🎎 🐲](https://youtu.be/wNwK3F9vTiI)
+
 Wow, [Super Soldiers Program 😻](https://youtu.be/J7SGTP_1mLE) to bring ladies 🐷 🥦 to the battle prepared well to cry 😣 😯 😭 effectively on their dead bodies.
 
 ***
@@ -45,6 +47,8 @@ Wow, [Super Soldiers Program 😻](https://youtu.be/J7SGTP_1mLE) to bring ladies
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 36 ) And whoever is blinded from remembrance of the Most Merciful - We appoint for him a devil, and he is to him a companion.` [Sura Az-Zukhruf - Aya 36]
 
 Those devils 😈 are fucken bombs 💣 from [god](https://en.wikipedia.org/wiki/Allah) to them to continue their shit 💩 in their life time before seeing the hell 🔥 during it via us as civilized societies across the [globe](https://en.wikipedia.org/wiki/Earth) using the BRUTE-FORCE of #security_authorities upon identification 😇.
+
+Thanks GOD. Jiggling can not be taught online, because those fucken families who got devils 😈 ONLY have this ability to teach themselves and their descendants, however crazy parents can ask them regarding some personal services. So do not mix 😇.
 
 ***
 
