@@ -74,7 +74,7 @@ Those devils 😈 are fucken bombs 💣 from [god](https://en.wikipedia.org/wiki
 
 ![pp,840x830-pad,1000x1000,f8f8f8 (1)](https://user-images.githubusercontent.com/17825804/226586270-8d39372c-bce5-418f-973c-5d74b9e33a00.jpg)
 
-![pp,840x830-pad,1000x1000,f8f8f8](https://user-images.githubusercontent.com/17825804/226586274-17af06c1-c6c4-4858-b580-71b661ecdf87.jpg)
+![a6dcb786da7563b487e395a6a38f0a9c](https://user-images.githubusercontent.com/17825804/226807090-4463d3b4-43b4-4e07-bf7c-dda9e26f1ba2.png)
 
 ![Prince_Hanzoku_terrorised_by_a_nine-_tailed_fox](https://user-images.githubusercontent.com/17825804/226586281-43bdd653-8778-4f59-b463-92d96d2e2d66.jpg)
 
