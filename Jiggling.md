@@ -82,4 +82,10 @@ Those devils 😈 are fucken bombs 💣 from [god](https://en.wikipedia.org/wiki
 
 ![negative-energy](https://user-images.githubusercontent.com/17825804/226627288-ef85d20e-d60e-4ea2-bb60-3ac7f31f92d0.jpg)
 
-![il_fullxfull 4260972289_aglc](https://user-images.githubusercontent.com/17825804/226627336-f8cf039b-1581-4b86-9e13-46465c9d7fa6.png)
+![A1e4+eO1TPL _SL1500_](https://user-images.githubusercontent.com/17825804/226813157-8eb2391e-6145-4bd5-bc71-c48c86c26e28.jpg)
+
+![Horoscope-Today-2](https://user-images.githubusercontent.com/17825804/226813167-1991c1f2-d363-4cd1-9cae-e0edc79a0a26.png)
+
+![634654196_orig](https://user-images.githubusercontent.com/17825804/226813169-1feac8cf-1431-400b-bf42-89b43363bc95.jpg)
+
+![160912000082420008](https://user-images.githubusercontent.com/17825804/226813171-2b11f5e8-9572-45fe-b05f-bab4be2732ed.png)
