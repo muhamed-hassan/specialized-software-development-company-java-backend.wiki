@@ -52,7 +52,7 @@ Those devils 😈 are fucken bombs 💣 from [god](https://en.wikipedia.org/wiki
 
 ![88691052](https://user-images.githubusercontent.com/17825804/226586113-32eb95bb-53df-4259-a98e-becf6470df1e.png)
 
-![Adult-Unisex-Halloween-Face-Masks-Japanese-Hannya-Demon-Oni-Samurai-Noh-Kabuki-Prajna-Devil-Mask-Latex jpg_Q90 jpg_](https://user-images.githubusercontent.com/17825804/226586115-089cbc93-73bd-4b18-bf21-7d2b9f28f526.png)
+![photo-1575844261401-d69721eb5044](https://user-images.githubusercontent.com/17825804/226806278-0f91cd75-3c08-4952-83d5-fcb1a5434685.png)
 
 ![guo-joker-1](https://user-images.githubusercontent.com/17825804/226586119-14f5aa7d-a7b6-44fe-a64a-2cea35c7e214.jpg)
 
