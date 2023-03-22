@@ -44,7 +44,7 @@ Those devils 😈 are fucken bombs 💣 from [god](https://en.wikipedia.org/wiki
 
 ![The-Devil-Samurai-Japan-Graphics-13102951-1](https://user-images.githubusercontent.com/17825804/226586082-97431fe0-1640-4785-a30b-3be2e9ded5de.jpg)
 
-![wQD7qjugshTtNdHB59AGJg](https://user-images.githubusercontent.com/17825804/226586097-09d59ed6-e691-4c22-8195-3bd48392b041.jpg)
+![characteristics-of-demons](https://user-images.githubusercontent.com/17825804/226806022-b1449f35-e597-468f-bfae-19cdbe541892.jpg)
 
 ![maxresdefault](https://user-images.githubusercontent.com/17825804/226627146-9a99253b-bce7-4dc4-ae9c-4babd863f94f.jpg)
 
