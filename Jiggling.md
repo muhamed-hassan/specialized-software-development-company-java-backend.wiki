@@ -36,6 +36,8 @@ Sad illegal reality across the globe 🗺 which get evaporated via `SPECIAL-FORC
 
 * [Sample 15 ✡️ 🕎 🛐](https://youtu.be/CANUMQhxNBg)
 
+* [Fake religions that came from their ass 🛐 ✡️ 📿 ⛪ ✝ 🕌 🕎](https://youtu.be/kAzdgYl0-lQ)
+
 Wow, [Super Soldiers Program 😻](https://youtu.be/J7SGTP_1mLE) to bring ladies 🐷 🥦 to the battle prepared well to cry 😣 😯 😭 effectively on their dead bodies.
 
 ***
