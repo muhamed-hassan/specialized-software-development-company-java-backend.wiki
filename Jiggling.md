@@ -54,6 +54,8 @@ Those devils 😈 are fucken bombs 💣 from [god](https://en.wikipedia.org/wiki
 
 Thanks GOD. Jiggling can not be taught online, because those fucken families who got devils 😈 ONLY have this ability to teach themselves and their descendants, however crazy parents can ask them regarding some personal services. So do not mix 😇.
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 191 ) And kill them wherever you overtake them and expel them from wherever they have expelled you, and fitnah is worse than killing. And do not fight them at al-Masjid al- Haram until they fight you there. But if they fight you, then kill them. Such is the recompense of the disbelievers.` [Sura Al-Baqara - Aya 191]
+
 ***
 
 [**`Solution 🔋 🧠 💪 ✅ 💯`**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D#faith-in-allah-and-moderate-level-of-physical--and-mental--strength-aka-bodys-energy-shall-be-leveled-up-a-bit-mate-without-depending-on-jiggling-%EF%B8%8F--------%EF%B8%8F-%EF%B8%8F----which-has-a-lot-of-prohibited-illegal-acts-like)
