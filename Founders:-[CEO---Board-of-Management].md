@@ -94,7 +94,7 @@ Mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_people
 * notice-period and 
 * job-period which is limited not made to the retirement age [60 years for both males ♂️ and females ♀️] 
 
-which are insult to a human.
+which are [insult](https://en.wikipedia.org/wiki/Humiliation) to a human.
 
 ***
 
