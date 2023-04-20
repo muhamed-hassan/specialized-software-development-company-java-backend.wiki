@@ -4,7 +4,7 @@
 
 ![0e305b61-492b-4d61-bc35-9d51ae80bda9](https://user-images.githubusercontent.com/17825804/223182795-84afa448-ce4b-4846-baf3-b0d6c86b7c77.png)
 
-![Chidori-Sasuke-Wallpaper](https://user-images.githubusercontent.com/17825804/223491705-9ec919c1-fbd9-4f15-ac85-690b5be4e944.jpg)
+![wallpapersden com_working-robot-future-2023-ai-art_1920x1080](https://user-images.githubusercontent.com/17825804/233377613-f6721c30-d924-42f1-accf-a64bdfd18e97.jpg)
 
 ![654b3b91290cc3ca8b3b](https://user-images.githubusercontent.com/17825804/223172160-64ab9746-81ff-4a3d-8f0f-2442a7eb0e18.png)
 
