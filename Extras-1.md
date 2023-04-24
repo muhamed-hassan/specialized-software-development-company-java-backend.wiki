@@ -43,6 +43,7 @@
 ***
 
 [Lovely CYBORG in movies 🤣.](https://www.youtube.com/watch?v=G4VmJcZR0Yg)
+* [Cartoon version](https://youtu.be/yP7KAeqK2kM)
 
 [Bad Marriage](https://youtu.be/zut_9bCKJUo)
 
