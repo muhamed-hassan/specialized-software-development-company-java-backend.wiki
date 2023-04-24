@@ -63,6 +63,7 @@
 * [The Powerpuff 🎠 Girls](https://youtu.be/BwFsr37TLu0)
 * [Naughty Spies 😎](https://youtu.be/7-h8CEZPvBM)
 * [Musical Kata 🥋 Tempo](https://youtu.be/N000qglmmY0)
+* [Thug](https://youtu.be/GIgLqN_rAXU)
 * [أشخاص هوائية غير مستقرة نفسيأ بدون أصل أو ثوابت ومبادئهم فى الحياة مثل المجرمين والإرهابيين لأن أهوائهم وغرائزهم هى التى تحكمهم](https://youtu.be/eeQWKNhFfPQ)
   - معناه أنهم غير خاضعين لنظم وقوانين الدول كلها
   - They have a mental disease called [**Immature_personality_disorder**](https://en.wikipedia.org/wiki/Immature_personality_disorder). When have 2 choices good and bad, then why you choose bad choice and still insisting on it.
