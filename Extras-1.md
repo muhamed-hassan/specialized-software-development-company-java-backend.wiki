@@ -106,4 +106,6 @@
 
 ![STL161236](https://user-images.githubusercontent.com/17825804/234020599-ec1a3149-7b62-4327-8069-93169382c529.jpg)
 
+![new-barbie-body-shape-original-24](https://user-images.githubusercontent.com/17825804/234260232-9f7f8abc-45bd-403f-b871-d2c7e464b535.jpg)
+
 ![HD-wallpaper-superman-adventure-avenger-cartoon-infinity-justice-league-war](https://user-images.githubusercontent.com/17825804/225026594-c83fb0a9-6bd8-43ca-958d-33a8fc5bb6ee.jpg)
