@@ -1,5 +1,4 @@
-
-![giphy (1)](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/fd3c75ee-326b-4170-98fb-929166069aee)
+![giphy (1)](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/fd3c75ee-326b-4170-98fb-929166069aee) ![giphy (4)](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/acadc005-751a-421b-8cef-61fab8400b54)
 
 
 
