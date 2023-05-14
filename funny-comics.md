@@ -8,8 +8,6 @@
 
 ![654b3b91290cc3ca8b3b](https://user-images.githubusercontent.com/17825804/223172160-64ab9746-81ff-4a3d-8f0f-2442a7eb0e18.png)
 
-![Robot-Girl-wallpaper-1920x1080](https://user-images.githubusercontent.com/17825804/223166128-00c96fed-72f7-4f32-bcae-52248d56392a.jpg)
-
 ![DSC04166-2-2](https://user-images.githubusercontent.com/17825804/223144066-dcc00d6d-4b95-4fa3-835a-908672d40f9a.png)
 
 ![transformers_animated___titans_by_rexblazer1_dcutri9-fullview](https://user-images.githubusercontent.com/17825804/223142061-9ac72a23-1823-4f7c-a009-8ed07f531b1f.jpg)
