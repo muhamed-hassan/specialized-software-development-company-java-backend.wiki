@@ -6,6 +6,14 @@
 
 ***
 
+# [Organization chart:](https://en.wikipedia.org/wiki/Organizational_structure)
+
+![Organization chart](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Organization%20Chart%20%5BJava%20backend%20-%20software%20development%20specialized%20company%5D.png)
+
+## Illegal ⚠ drinks (alcoholic 🥃 🍻 🥂) and drugs and smoking 🚭 are not allowed inside the facility, [also employees with such illegal fucken habits are not allowed in such facility](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
+
+***
+
 Just replace the **cube** of `software development unit` to a specialized unit recruitment/hr or marketing or ... etc. 
 
 The **cube replacement** represents the **`main function (activity) of the corporation`**, which means its source of income that maintains the stability of a corporation besides supporting the surrounding societies via [taxes](https://en.wikipedia.org/wiki/Tax) that are part of development given to societies managed via [governing system](https://en.wikipedia.org/wiki/Government)s and giving [internships](https://en.wikipedia.org/wiki/Internship) to the newcomers to the job market after graduation ([University](https://en.wikipedia.org/wiki/University) | [Vocational](https://en.wikipedia.org/wiki/Vocational_education)) which mimics real world experience and knowledge.
@@ -38,14 +46,6 @@ The **cube replacement** represents the **`main function (activity) of the corpo
 10. [Corporate Internships](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Corporate-Internship-Programs) after full stabilization and delivering 1 successful project to the society.
 11. Notes about [Operations Unit.](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Operations-Unit)
 12. [R&D center](https://en.wikipedia.org/wiki/Research_and_development) who belongs to a LEGAL university which is subject to a governing system is [Sun Microsystems](https://en.wikipedia.org/wiki/Sun_Microsystems)
-
-***
-
-# [Organization chart:](https://en.wikipedia.org/wiki/Organizational_structure)
-
-![Organization chart](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Organization%20Chart%20%5BJava%20backend%20-%20software%20development%20specialized%20company%5D.png)
-
-## Illegal ⚠ drinks (alcoholic 🥃 🍻 🥂) and drugs and smoking 🚭 are not allowed inside the facility, [also employees with such illegal fucken habits are not allowed in such facility](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
 
 ***
 
