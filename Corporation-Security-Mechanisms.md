@@ -1,4 +1,4 @@
-Secured facility, new specialized locked building who is controlled from its gateway using the access cards for employees inside. No need for security staff. Also for proving incidents you need to install security cameras.
+Secured facility, new specialized locked building who is controlled from its gateway using the access cards for employees inside. No need for [security staff](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Whores-of-security-staff). Also for proving incidents you need to install security cameras.
 
 Apply [physical security](https://en.wikipedia.org/wiki/Physical_security) mechanisms to guard the company's boundaries by using **access cards** which contains embedded info about employee which defines him/her to the company as photo and id and full name for employees. 
 
