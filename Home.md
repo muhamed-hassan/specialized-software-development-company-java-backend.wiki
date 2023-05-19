@@ -12,6 +12,10 @@ The **cube replacement** represents the **`main function (activity) of the corpo
 
 ***
 
+[**`Supporting cubes of an organization`**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Supporting-cubes-of-organization)
+
+***
+
 `Hiring system`: [mandatory details to check.](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Hiring-system)
 
 ***
