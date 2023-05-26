@@ -8,11 +8,11 @@
 
 ![giphy](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/67631c81-009d-4ccf-a467-21f891eadb6d)
 
+![giphy](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/4aa456cc-dbcd-48f5-aab2-5de4e965ae44)
+
 ![Crazy-Desktop-Wallpapers](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/55f46cc5-2ed5-4786-91f4-347dfac3bf0b)
 
 ![61d5sp608tuujwit](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/6e5698c7-a703-4a41-a080-5d639629a888)
-
-![crazy-joker-art-4k_1539978758](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/bb914f07-00c6-46da-8e9a-af4032d3d9f6)
 
 ![Gogs-Funny-3D-HD-Wallpaper](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/74d5d910-de5b-42e9-90c8-e58cede62474)
 
