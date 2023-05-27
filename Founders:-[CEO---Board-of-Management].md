@@ -101,7 +101,7 @@ Mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_people
 
 * probation-period and 
 * notice-period and 
-* job-period which is limited not made to the retirement age [60 years for both males ♂️ and females ♀️] 
+* job-period which is limited and not made to the retirement age [60 years for both males ♂️ and females ♀️] 
 
 which are [insult](https://en.wikipedia.org/wiki/Humiliation) to a human.
 
