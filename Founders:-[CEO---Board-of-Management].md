@@ -105,6 +105,8 @@ Mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_people
 
 which are [insult](https://en.wikipedia.org/wiki/Humiliation) to a human.
 
+`Their job contracts are illegal and not abiding by to the `**`Labor bureau`**` system per country due to their terrorism.`
+
 ***
 
 Also there is nothing called [`invention 🤪`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) which is based on [ignorance 🤐 🤤 🤓 🤡 🤖 👾 🙀](https://en.wikipedia.org/wiki/Uncontacted_peoples) in [`PRIVATE`](https://en.wikipedia.org/wiki/Prostitution), however the proper name is **re-use the theory wisely 🤔 🧠 ✍ 📚**.
