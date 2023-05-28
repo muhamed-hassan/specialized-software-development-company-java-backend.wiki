@@ -109,6 +109,8 @@ which are [insult](https://en.wikipedia.org/wiki/Humiliation) to a human.
 
 ![giphy](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/056ed927-a466-4cf9-8e7a-db413228d557)
 
+[**`Template of a legal contract`**](https://en.wikipedia.org/wiki/Contract)
+
 ***
 
 Also there is nothing called [`invention 🤪`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) which is based on [ignorance 🤐 🤤 🤓 🤡 🤖 👾 🙀](https://en.wikipedia.org/wiki/Uncontacted_peoples) in [`PRIVATE`](https://en.wikipedia.org/wiki/Prostitution), however the proper name is **re-use the theory wisely 🤔 🧠 ✍ 📚**.
