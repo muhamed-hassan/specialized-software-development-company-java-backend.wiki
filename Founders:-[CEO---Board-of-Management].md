@@ -72,7 +72,8 @@ Fight **legally/ethically** till you drop 💪 🧠. Know the game rules [(Syste
 
 ***
 
-**By the way:** 
+### By the way:
+
 * `Job market` belongs to a [country](https://en.wikipedia.org/wiki/Country) because it use it to manage its [economy](https://en.wikipedia.org/wiki/Economy) effectively NOT the mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA investors (business owners)
   - `Job market` contains:
     - [Governmental](https://en.wikipedia.org/wiki/Government) entities
