@@ -25,6 +25,8 @@
 # Warning: ⚠ ⛔ 🛡 🚫 ☢ ☣ ❌
 [**Robotics/Mechatronics 🔫 🎠 🥋 🐷 👽 👾 🤖 🙀**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/funny-comics) field is for mother fuckers who like sex-toys because it has no useful application in real life scenarios. 
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 170 ) And when it is said to them, "Follow what Allah has revealed," they say, "Rather, we will follow that which we found our fathers doing." Even though their fathers understood nothing, nor were they guided?` [Sura Al-Baqara - Aya 170]
+
 [**Heroes 🤔 🤣**](https://www.youtube.com/watch?v=1onjKMGZj2M)
 
 * [Intro](https://www.youtube.com/watch?v=rg7ln3q_NBE)
