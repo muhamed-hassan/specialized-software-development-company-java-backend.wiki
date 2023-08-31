@@ -1,4 +1,4 @@
-Both CEO and [board of management](https://en.wikipedia.org/wiki/Board_of_directors) can be brought from:
+Both [CEO](https://www.youtube.com/watch?v=5NobwY69EWw) and [board of management](https://en.wikipedia.org/wiki/Board_of_directors) can be brought from:
 * 1 [Professor](https://en.wikipedia.org/wiki/Professor) who holds a bloody hell strong 💪 record in [`information systems`](https://en.wikipedia.org/wiki/Information_system) who ACTs as [CEO](https://en.wikipedia.org/wiki/Chief_executive_officer) which is mandatory to be selected wisely via the Board of Management AND 
 * 1 retired security officer (military or police) is mandatory to be in the Board of Management AND
 * retired high heads in government AND 
