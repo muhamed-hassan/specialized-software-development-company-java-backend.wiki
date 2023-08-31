@@ -1,3 +1,7 @@
+![20211209-samsung-san-jose-headquarters-01](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/92cd8cdf-67e9-4b45-a1ef-f8d2ed0abbb5)
+
+***
+
 **`Prerequisites`** to initiate this [corporation](https://en.wikipedia.org/wiki/Corporation) type, you need to have other **`4`** similar standalone bloody hell strong authentic corporations to do the:
 1. [Recruitment](https://en.wikipedia.org/wiki/Recruitment)/[HR](https://en.wikipedia.org/wiki/Human_resource_management) functions, 
 2. [Marketing](https://en.wikipedia.org/wiki/Marketing) functions,
