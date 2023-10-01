@@ -19,4 +19,4 @@
 
 ### Purpose:
 * Used to automate a manual-information-system AKA the legal paper-document-system who has a known load of users in advance as the definition of its runtime.
-* Employees and internal systems.
+* Employees and internal systems as [factories](https://en.wikipedia.org/wiki/Factory) regardless its specialization because it's considered as a black-box that has no users interactions at all, however there is an organization-to-organization integration from that internal type till it reaches an integration with something from external type.
