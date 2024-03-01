@@ -59,3 +59,10 @@ The **cube replacement** represents the **`main function (activity) of the corpo
 # Adopted [Architecture](https://en.wikipedia.org/wiki/Frontend_and_backend) Overview:
 
 ![Software_Development_Specialization](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Software_Development_Specialization.png)
+
+***
+***
+
+### `Warning 🛡 ⚠:`
+
+Be aware of [consultation companies 🙈 🙉 🙊](https://www.youtube.com/@SECCEgypt/featured) (fake training which shall be taught instead within the legal education tracks whether it was a vocational-education level or university-education level) AKA fake value added 💩 🤪 🤡 🏳️‍🌈 🍾 from certification and training shitty misry things.
