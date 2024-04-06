@@ -16,7 +16,6 @@
 * [Computer Hardware](https://en.wikipedia.org/wiki/Computer_hardware)
 
 ### Applications:
-* Backbone of [ISP](https://en.wikipedia.org/wiki/Internet_service_provider)
 * Backbone of [Telecom](https://en.wikipedia.org/wiki/Telecommunications)
 * ... etc
 
