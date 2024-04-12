@@ -67,6 +67,8 @@ The **cube replacement** represents the **`main function (activity) of the corpo
 
 Be aware of [consultation companies 🙈 🙉 🙊](https://www.youtube.com/@SECCEgypt/featured) (fake training which shall be taught instead within the legal education tracks whether it was a vocational-education level or university-education level) AKA fake value added 💩 🤪 🤡 🏳️‍🌈 🍾 from certification and training shitty misry things. Another [fake example](https://www.youtube.com/@Java.Brains/playlists) of unconnected illogical university-level courses, while it should not be sold as this. besides illogical [relocation-company](https://www.youtube.com/@Honeypotio/playlists).
 
+Another sample of [fake training institute 🏳️‍🌈](https://youtube.com/@itichannel) that can be found per country that hides behind corrupted-business-owners which gives immature-content regarding different disciplines of information technology to university graduates while a **mature-content** shall be taught inside the university instead, AKA no more fucken fake courses and certificates.
+
 Check my version of aligning them with different career paths in action AKA our fucken life needs:
 
 * [Development roles](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
