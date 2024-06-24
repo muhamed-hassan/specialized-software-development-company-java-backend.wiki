@@ -23,7 +23,7 @@ It's considered as a **standalone corporate** like a bank which solves the socie
 
 ### Story of fake money:
 
-Not a [private](https://en.wikipedia.org/wiki/Uncontacted_peoples) one which is illegal/unethical in the job market to start utilizing the acquired science and knowledge from [university-grads](https://en.wikipedia.org/wiki/Bachelor%27s_degree) and [vocational-grads](https://en.wikipedia.org/wiki/Vocational_education). I think its time to give a chance to those [hard minded people](https://en.wikipedia.org/wiki/Solipsism_syndrome) to think about [investing](https://en.wikipedia.org/wiki/Investment) in [banks](https://en.wikipedia.org/wiki/Bank) and [stocks market](https://en.wikipedia.org/wiki/Stock_market). 
+Not a [private](https://en.wikipedia.org/wiki/Uncontacted_peoples) one which is illegal/unethical in the **`job market`** to start utilizing the acquired science and knowledge from [university-grads](https://en.wikipedia.org/wiki/Bachelor%27s_degree) and [vocational-grads](https://en.wikipedia.org/wiki/Vocational_education). I think its time to give a chance to those [hard minded people](https://en.wikipedia.org/wiki/Solipsism_syndrome) to think about [investing](https://en.wikipedia.org/wiki/Investment) in [banks](https://en.wikipedia.org/wiki/Bank) and [stocks market](https://en.wikipedia.org/wiki/Stock_market). 
 
 Unfortunately they can't because their bank accounts will be frozen via governmental authorities once their `Jiggling` is identified because it's illegal and unstable. The value of their cash is declining with time if is it real due to the rise of the civilization 🙄.
 
@@ -76,8 +76,8 @@ Fight **legally/ethically** till you drop 💪 🧠. Know the game rules [(Syste
 
 ### By the way:
 
-* `Job market` belongs to a [country](https://en.wikipedia.org/wiki/Country) because it use it to manage its [economy](https://en.wikipedia.org/wiki/Economy) effectively NOT the mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA investors (business owners)
-  - `Job market` contains:
+* **`job market`** belongs to a [country](https://en.wikipedia.org/wiki/Country) because it use it to manage its [economy](https://en.wikipedia.org/wiki/Economy) effectively NOT the mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA investors (business owners)
+  - **`job market`** contains:
     - [Governmental](https://en.wikipedia.org/wiki/Government) entities
       - [ministries](https://en.wikipedia.org/wiki/Ministry_(collective_executive)) 🏬 regardless of each specialization,
       - security authorities as ( [military](https://en.wikipedia.org/wiki/Military) and [police](https://en.wikipedia.org/wiki/Police) 👮 🕵 🚒 🚓 🚨 ),
