@@ -1,1 +1,5 @@
-TODO
+# What is a [startup](https://youtu.be/w6KhkbcMC6w?si=hJyp17aRMmBp1Z4u)?
+
+![333875972-11b6f3f5-8ca9-46ca-9416-2155b585f6e2](https://github.com/user-attachments/assets/cebb6a8d-c80e-41fd-8274-f126fa6a170e)
+
+![333875979-caab4be2-af80-4d00-992d-f3c59edc37c0](https://github.com/user-attachments/assets/cfae0257-dfe4-43cc-b394-e16cf1c93bbb)
