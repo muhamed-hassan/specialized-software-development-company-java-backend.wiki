@@ -44,15 +44,15 @@ Wow, [Super Soldiers Program 😻](https://youtu.be/J7SGTP_1mLE) to bring ladies
 
 ### FYI: 
 
-* Those [mother fuckers terrorists](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who are not subject to any rules or laws that belongs to any [governing system](https://en.wikipedia.org/wiki/Government) have no choice to deal with devils 😈 to teach them jiggling to achieve their nasty plans to conquer the world and challenge the [god](https://en.wikipedia.org/wiki/Allah).
+* Those [mother fuckers terrorists](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who are not subject to any rules or laws that belongs to any [governing system](https://en.wikipedia.org/wiki/Government) have no choice to deal with devils 😈 to teach them juggling to achieve their nasty plans to conquer the world and challenge the [god](https://en.wikipedia.org/wiki/Allah).
 
-* Any [paranormal phenomena](https://en.wikipedia.org/wiki/Paranormal) which can not be interpreted via science AKA paper and pen based on knowledge, then it can be considered as _Jiggling_.
+* Any [paranormal phenomena](https://en.wikipedia.org/wiki/Paranormal) which can not be interpreted via science AKA paper and pen based on knowledge, then it can be considered as _Juggling_.
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 36 ) And whoever is blinded from remembrance of the Most Merciful - We appoint for him a devil, and he is to him a companion.` [Sura Az-Zukhruf - Aya 36]
 
 Those devils 😈 are fucken bombs 💣 from [god](https://en.wikipedia.org/wiki/Allah) to them to continue their shit 💩 in their life time before seeing the hell 🔥 during it via us as civilized societies across the [globe](https://en.wikipedia.org/wiki/Earth) using the BRUTE-FORCE of #security_authorities upon identification 😇.
 
-Thanks GOD. Jiggling can not be taught online, because those fucken families who got devils 😈 ONLY have this ability to teach themselves and their descendants, however crazy parents can ask them regarding some personal services. So do not mix 😇.
+Thanks GOD. Juggling can not be taught online, because those fucken families who got devils 😈 ONLY have this ability to teach themselves and their descendants, however crazy parents can ask them regarding some personal services. So do not mix 😇.
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 191 ) And kill them wherever you overtake them and expel them from wherever they have expelled you, and fitnah is worse than killing. And do not fight them at al-Masjid al- Haram until they fight you there. But if they fight you, then kill them. Such is the recompense of the disbelievers.` [Sura Al-Baqara - Aya 191]
 
