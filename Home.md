@@ -69,6 +69,8 @@ Be aware of [consultation companies 🙈 🙉 🙊](https://www.youtube.com/@SEC
 
 Another sample of [fake training institute 🏳️‍🌈](https://youtube.com/@itichannel) that can be found per country that hides behind corrupted-business-owners which gives immature-content regarding different disciplines of information technology to university graduates while a **mature-content** shall be taught inside the university instead, AKA no more fucken fake courses and certificates.
 
+Another sample of [fake-private-university](https://www.miu.edu/) that is managed by foreigners which bring students from abroad to fill fakely the local american-job-market by them. WTF is this ???. 
+
 Check my version of aligning them with different career paths in action AKA our fucken life needs:
 
 * [Development roles](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
