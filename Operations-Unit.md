@@ -15,3 +15,11 @@
 * `Kitchen area` will be running via help-yourself method which means if you need a drink, make it for yourself
 
 * `Kitchen` shall be refilled with drinks who contains [legal caffeine (Tea, Coffee, Nescafe, ...)](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/legal-caffeine), sugar, ... upon need via the `Operations Unit` during the weekend
+
+***
+
+# [Water dispenser](https://en.wikipedia.org/wiki/Water_dispenser):
+
+![61sKShMjNmL _AC_SL1500_](https://github.com/user-attachments/assets/c7d60cc2-42e0-4dc3-a881-5d3023fcf7c1)
+
+![71Wqxem8XWL _AC_SL1500_](https://github.com/user-attachments/assets/15bc597f-bb39-46c1-ad16-de53605c76ba)
