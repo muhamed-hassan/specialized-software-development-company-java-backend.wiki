@@ -14,4 +14,4 @@
 
 * `Kitchen area` will be running via help-yourself method which means if you need a drink, make it for yourself
 
-* `Kitchen` shall be refilled with drinks who contains [legal caffeine (Tea, Coffee, Nescafe, ...)](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/legal-caffeine), powder milk, ... upon need via the `Operations Unit` during the weekend
+* `Kitchen` shall be refilled with drinks who contains [legal caffeine (Tea, Coffee, Nescafe, ...)](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/legal-caffeine), sugar, ... upon need via the `Operations Unit` during the weekend
