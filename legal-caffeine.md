@@ -1,1 +1,23 @@
-TODO
+![71PER2rhw4L _AC_SL1500_](https://github.com/user-attachments/assets/59813c77-12a3-40c8-9eba-cba6efb720f4)
+
+![91h1gX9pAJL _AC_SL1500_](https://github.com/user-attachments/assets/b683f2f9-2233-4a7d-a88f-f352841d7940)
+
+![91SycBYrHFL _AC_SL1500_](https://github.com/user-attachments/assets/1dfcbd55-e764-4acc-8137-2251ab1d3291)
+
+![615lxW-5pRL _AC_SL1500_](https://github.com/user-attachments/assets/67b297ba-7e28-4eaa-bec9-521637914181)
+
+![1316671_2](https://github.com/user-attachments/assets/f3c47fb0-dabe-49c3-b42f-aabb66ee544b)
+
+![09300605119611_C1C1_1](https://github.com/user-attachments/assets/2eca687e-c805-4f32-a867-5e19a7c1b72b)
+
+![download](https://github.com/user-attachments/assets/b06d05f8-7774-4570-b531-c96107ad8ad9)
+
+![kmem-100-12x6-500-250-turk-kahvesi-agustos-2024-ingilizce](https://github.com/user-attachments/assets/b5b3b62d-bcaa-4e8a-82c9-843a75440d8e)
+
+![51gKnYqjXcL _AC_SL1212_](https://github.com/user-attachments/assets/50b0893b-570c-44c9-a186-08cc01874fdd)
+
+![51IOj8mWLRL _AC_SL1500_](https://github.com/user-attachments/assets/80399ccc-40a8-4651-b007-4d9626f43da0)
+
+![61EEqmWjzUL _AC_SL1500_](https://github.com/user-attachments/assets/ca5ba0a6-f3ba-4fa0-bbdf-407723e2d485)
+
+![61naPngeWvL _AC_SL1500_](https://github.com/user-attachments/assets/58b30158-d741-49dc-992d-8fcc3a17c9a6)
