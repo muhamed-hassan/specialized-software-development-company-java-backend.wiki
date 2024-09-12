@@ -16,6 +16,8 @@
 
 * `Kitchen` shall be refilled with drinks who contains [legal caffeine (Tea, Coffee, Nescafe, ...)](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/legal-caffeine), sugar, ... upon need via the `Operations Unit` during the weekend
 
+* **`EATING`** ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ is not allowed in such facilities to avoid staying for long times in the bathroom as countryside savage dogs do with a lot of noise and bad smell.
+
 ***
 
 # [Water dispenser](https://en.wikipedia.org/wiki/Water_dispenser):
