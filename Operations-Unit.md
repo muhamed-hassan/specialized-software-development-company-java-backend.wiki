@@ -25,3 +25,9 @@
 ![61sKShMjNmL _AC_SL1500_](https://github.com/user-attachments/assets/c7d60cc2-42e0-4dc3-a881-5d3023fcf7c1)
 
 ![71Wqxem8XWL _AC_SL1500_](https://github.com/user-attachments/assets/15bc597f-bb39-46c1-ad16-de53605c76ba)
+
+***
+
+# Bathroom supplies:
+
+TODO
