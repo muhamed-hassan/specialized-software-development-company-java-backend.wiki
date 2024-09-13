@@ -30,4 +30,11 @@
 
 # Bathroom supplies:
 
-TODO
+![61jZBGlt87L _AC_SL1500_](https://github.com/user-attachments/assets/ac55e427-c791-414a-9c0a-897ed4b37410)
+
+![71oENeYmZvL _SL1500_](https://github.com/user-attachments/assets/865246d5-90c7-4369-972b-20147c43ffa9)
+
+![81NiTCqJmAL _AC_SL1500_](https://github.com/user-attachments/assets/eea27b67-a279-477a-bdc8-9fed4b2ed76a)
+
+![618TPVPCKEL _AC_SL1000_](https://github.com/user-attachments/assets/495cb22a-ed9c-48b5-99b2-a901532a5ce6)
+
