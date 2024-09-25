@@ -43,3 +43,5 @@
 ![#entrepreneurfail Job Secrecy Secret Service Agent](https://github.com/user-attachments/assets/ef9f5cb1-e292-43b3-8676-9b29c9a13a81)
 
 ![#entrepreneurfail Measuring Bad Leads](https://github.com/user-attachments/assets/48b3758a-8998-4ba3-9e97-003895bd831b)
+
+![757301_poster](https://github.com/user-attachments/assets/7eb9225f-9aca-497a-99f2-c90efecfae64)
