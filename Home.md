@@ -1,3 +1,5 @@
+![anonymous-hacker-free-photo](https://github.com/user-attachments/assets/7b652f81-8d15-4de5-8a27-19f4bbfab8be)
+
 ![20211209-samsung-san-jose-headquarters-01](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/92cd8cdf-67e9-4b45-a1ef-f8d2ed0abbb5)
 
 ***
