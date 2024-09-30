@@ -1,3 +1,15 @@
+![1_MtUSdBiXkcFPot1LnlPtNA](https://github.com/user-attachments/assets/36020a3a-f101-44dc-b1ff-1305487a0e7d)
+
+![1-2](https://github.com/user-attachments/assets/c345dc6f-a837-458f-bcbf-b9041f8e076a)
+
+![Black-and-Ivory-Minimalist-Size-Chart-Instagram-Post-3](https://github.com/user-attachments/assets/6848d2ca-c3ef-419e-8c7f-918527e410ad)
+
+![cleaning-labor-services](https://github.com/user-attachments/assets/ad7690f2-5f2c-4b16-a84c-16f9c9107bd8)
+
+![Office-Cleaning-1024x1024](https://github.com/user-attachments/assets/1523610e-9d30-4cfd-8cca-4ec40e8964c4)
+
+![Solutions-of-DW-2](https://github.com/user-attachments/assets/8918fbc2-6467-41b3-b551-7e49af5b98c9)
+
 # Instructions:
 
 * Cleaning the facility shall be done via equipment with high quality to avoid energy draining for the stuff who are doing it, besides it shall be done during the 2 days of the weekend, then those stuff shall take a rest during the other 5 days. It's an intense physical activity, so the stuff shall take a rest due to that.
