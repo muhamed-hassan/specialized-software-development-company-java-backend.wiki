@@ -1,3 +1,5 @@
+![di1p8xr-f518f255-a339-49ec-b972-15ea85826509](https://github.com/user-attachments/assets/d30f91cc-dd57-4777-9b78-36705d87e06c)
+
 Due to the financial aids which has funded the stability of the corporations from this type, then it's better to attach internship programs to bring effective Juniors to the industry with the support of local universities.
 
 Sample of preparation of a [`Junior Java Developer [Backend]`](https://www.linkedin.com/pulse/corporate-internship-prepare-effective-junior-java-developer-hassan/)
