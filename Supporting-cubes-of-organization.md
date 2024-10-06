@@ -1,3 +1,5 @@
+![vityaz_by_maxprodanov_dc9vysf-pre](https://github.com/user-attachments/assets/5474c312-b36b-4695-b214-1940eccac240)
+
 # Those units (departments) can be attached to other types of organizations regardless of their main function:
 
 ### Accounting Unit (Department)
