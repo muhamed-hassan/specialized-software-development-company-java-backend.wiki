@@ -97,4 +97,4 @@
 ***
 ***
 
-In order to be able to conduct a successful business, you have to be looking professional without any kind of emitting any negative energy. for more details, you can check this [**`guide`**](https://github.com/muhamed-hassan/self-care/wiki/Clothes). Just be yourself.
+In order to be able to conduct a successful business ✅, you have to be looking professional ✅ without any kind of emitting any negative energy ❌. For more details, you can check this [**`guide ✅`**](https://github.com/muhamed-hassan/self-care/wiki/Clothes). Just be yourself.
