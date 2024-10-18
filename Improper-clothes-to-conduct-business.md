@@ -1,3 +1,5 @@
+# Some samples from countryside savage dogs that steals a person's freedom by letting it wear uncomfortable clothes in civilian jobs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
+
 ![ice-white-omani-jubbah_2000x](https://github.com/user-attachments/assets/8b9a2c07-e3f6-4963-922d-4c0295ecb559)
 
 ![ich-003-1-wine-puce-pink-a](https://github.com/user-attachments/assets/d51cb412-2800-4904-a242-08e65657a545)
