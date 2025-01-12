@@ -93,9 +93,7 @@
 
 # [Girls, This is a Bad example ❌ in reality:](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women)
 
-![kitsune_fox_clan_by_mathiasjudias_dft8n8m-pre](https://user-images.githubusercontent.com/17825804/233377916-3b2492eb-24a5-4d98-b6b3-f512e763ee18.jpg)
-
-![dfuic6e-e069533d-47ea-444e-a31a-e05eb11bb753](https://user-images.githubusercontent.com/17825804/233377924-bdf32c8c-7914-4ca7-9678-8b281e7261bc.jpg)
+![giphy-1](https://github.com/user-attachments/assets/d67c496f-2e7b-416a-a05a-19e7ed3409bc)
 
 ![wp8207005](https://user-images.githubusercontent.com/17825804/224534293-7f7e56aa-78ce-4e30-adf6-73122822b4e8.png)
 
