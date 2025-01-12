@@ -1,3 +1,5 @@
+![di6mdon-91a36def-796b-4380-b4a3-3544f5494a7f](https://github.com/user-attachments/assets/f07e66eb-2c2a-42bb-bd64-5ca3cd8ffbc3)
+
 Retired professors specialized in [accounting](https://en.wikipedia.org/wiki/Accounting) 💪 as a head of `Accounting Unit` is **MANDATORY** and shall be selected via the Board of Management as other Heads.
 
 Corporation who issues its stocks in the [stocks market](https://en.wikipedia.org/wiki/Stock_market) for financing purposes besides other stuff. kindly note that the `Accounting Unit` will take care of those things to bring legal and stable monetary value over long run (like doing deposits at banks with certain rules, buying stocks from [stocks market](https://en.wikipedia.org/wiki/Stock_market) which do the similar effect, and others ... etc) to stabilize the company besides governmental aids (temporarily till full stabilization to initiate other corporations using similar model) and others from charity funders (temporarily till full stabilization to initiate other corporations using similar model) worldwide.
