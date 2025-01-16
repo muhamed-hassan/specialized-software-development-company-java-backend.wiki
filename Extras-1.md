@@ -103,10 +103,6 @@
 
 ![anne-hathaway-halle-berry-zoe-kravitz-catwoman-9b77ff1af8d543aa968ceebd350aeac6](https://user-images.githubusercontent.com/17825804/234020565-b9dfc0a6-cc95-4507-9d37-aebdcbb0f780.jpg)
 
-![FrraanHWIAApd9n](https://user-images.githubusercontent.com/17825804/234183979-a2a6e3f8-b754-48c4-ae7d-c88dd9e1add6.jpg)
-
-![STL161236](https://user-images.githubusercontent.com/17825804/234020599-ec1a3149-7b62-4327-8069-93169382c529.jpg)
-
 ![new-barbie-body-shape-original-24](https://user-images.githubusercontent.com/17825804/234260232-9f7f8abc-45bd-403f-b871-d2c7e464b535.jpg)
 
 ![333875972-11b6f3f5-8ca9-46ca-9416-2155b585f6e2](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/937e8d3e-ff16-42ee-af8f-85e4e3a2936d)
