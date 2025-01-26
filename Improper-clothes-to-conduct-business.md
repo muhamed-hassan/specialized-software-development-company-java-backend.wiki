@@ -94,6 +94,8 @@
 
 ![jolieprovencalbluefloral-27](https://github.com/user-attachments/assets/70fe3c6a-8554-4865-ad36-1563e897be6f)
 
+![Hasidic_Men_on_Street](https://github.com/user-attachments/assets/6a1827da-8d1d-447b-b695-e50f3cf19ac7)
+
 ***
 ***
 
