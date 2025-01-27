@@ -96,7 +96,7 @@ Fight **legally/ethically** till you drop 💪 🧠. Know the game rules [(Syste
   - Business entities that used for society development as salary per citizen and taxes as a result which are considered as an economical entities to stabilizes a [country](https://en.wikipedia.org/wiki/Country) not as [sex-shops in the meantime who belongs to one person and call themselves company](https://en.wikipedia.org/wiki/Prostitution) which is considered as a terror targets ☠ worldwide 🌍 🌎 🌏.
     - banks for instance and its organizational chart can be enhanced further using same cubes way of thinking which will do cost reduction at the end effectively.
       - RECRUITMENT shall be occur outside the bank itself to fill its full capacity not as the case now who are making intentionally unemployment.
-      - [Whores-of-security-staff](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Whores-of-security-staff) in banks shall be replaced with educated-reception-staff. Because no one other than **`#security_authorities`** is eligible to do that, so they're considered as a mother fuckers criminals till their vanishment and replacement.
+      - [Whores-of-security-staff](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) in banks shall be replaced with educated-reception-staff. Because no one other than **`#security_authorities`** is eligible to do that, so they're considered as a mother fuckers criminals till their vanishment and replacement.
 
 ***
 
