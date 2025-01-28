@@ -8,3 +8,5 @@
 
 * [Windows Server Administration Fundamentals](https://drive.google.com/file/d/1RKRlvBDDUAF_PwSE06NK7fxtEjUSoFRU/view?usp=share_link)
 
+* [VMware Cookbook](https://github.com/user-attachments/files/18569508/VMwareCookbook.pdf)
+
