@@ -2,6 +2,8 @@
 
 ![20211209-samsung-san-jose-headquarters-01](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/92cd8cdf-67e9-4b45-a1ef-f8d2ed0abbb5)
 
+![468978](https://user-images.githubusercontent.com/17825804/220904575-11ff1a21-4290-42ba-a243-d15c7ebe26af.jpg)
+
 ***
 
 **`Prerequisites`** to initiate this [corporation](https://en.wikipedia.org/wiki/Corporation) type, you need to have other **`4`** similar standalone bloody hell strong authentic corporations to do the:
