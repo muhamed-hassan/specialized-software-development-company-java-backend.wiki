@@ -106,11 +106,25 @@
 
 ![07053-3-d blue_1](https://github.com/user-attachments/assets/11f55b41-9e0c-406f-b49e-4204bdf9a614)
 
+***
+
+# Wearing weird style of pants will make you a whore or a countryside slut which is not recommended:
+
 ![S743836297bc94ad4b51130383a7f7c6ef](https://github.com/user-attachments/assets/1fab7d44-0081-481d-a821-c33752055402)
 
 ![112354273-ALT2](https://github.com/user-attachments/assets/895705d1-9a3c-4068-8725-2fd80e6d59ff)
 
 ![112354319-HERO](https://github.com/user-attachments/assets/7187c079-39a4-4cac-9827-afaad411caa1)
+
+![cd459849603dfe69ed707d1b4e055302](https://github.com/user-attachments/assets/c5d1fe43-139a-4653-8929-3ec221fab9bc)
+
+![denim-short-black-16093-capri-black-island-9624-16-B](https://github.com/user-attachments/assets/f7ef7359-7d4c-4d8e-ad75-fa9becc4523b)
+
+![-Jean-Jorts-with-Pockets-Casual-Trousers-Cotton-Denim-Tears-Short-Jeans-Pants-for-Men](https://github.com/user-attachments/assets/2c12c5eb-9861-40fc-a239-b082e6c1e2a6)
+
+![64787a39c588401696164729-men-39-s-big-and-tall-denim-baggy](https://github.com/user-attachments/assets/1c9e4944-2463-49e4-86a0-1acab4d936af)
+
+![1068448403](https://github.com/user-attachments/assets/711fc969-fb01-46e1-977f-334bfc93ae5c)
 
 ***
 ***
