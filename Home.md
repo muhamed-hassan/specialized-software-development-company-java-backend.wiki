@@ -4,6 +4,18 @@
 
 ![468978](https://user-images.githubusercontent.com/17825804/220904575-11ff1a21-4290-42ba-a243-d15c7ebe26af.jpg)
 
+![Skyscrappers](https://github.com/user-attachments/assets/5ed3639b-eeb4-4628-8bf6-1c0b44d302ed)
+
+![1488061487](https://github.com/user-attachments/assets/143a2ffe-b6fe-4942-8048-47e4401e6729)
+
+![191213132827-chongqing-skyline](https://github.com/user-attachments/assets/f9f80ab5-e078-4db1-9d9f-ea44238a09c5)
+
+![russiatower6](https://github.com/user-attachments/assets/1ec009e5-87f7-433d-9dfb-d7cd8029404b)
+
+![shutterstock-114734560-huge-licensed-scaled](https://github.com/user-attachments/assets/5ea87a5e-3beb-40a9-a6ea-b229b907e71c)
+
+![sky20_pennzoil-place_bytoddurban_ccsc1p](https://github.com/user-attachments/assets/233d7219-cee1-4747-ba6a-c3ae7987f646)
+
 ***
 
 **`Prerequisites`** to initiate this [corporation](https://en.wikipedia.org/wiki/Corporation) type, you need to have other **`4`** similar standalone bloody hell strong authentic corporations to do the:
