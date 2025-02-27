@@ -1,5 +1,3 @@
-![anonymous-hacker-free-photo](https://github.com/user-attachments/assets/7b652f81-8d15-4de5-8a27-19f4bbfab8be)
-
 ![20211209-samsung-san-jose-headquarters-01](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/92cd8cdf-67e9-4b45-a1ef-f8d2ed0abbb5)
 
 ![468978](https://user-images.githubusercontent.com/17825804/220904575-11ff1a21-4290-42ba-a243-d15c7ebe26af.jpg)
@@ -92,3 +90,8 @@ Check my version of aligning them with different career paths in action AKA our 
 * [Development roles](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
 * [System administration roles](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
 * [Quality assurance roles](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
+
+***
+***
+
+![anonymous-hacker-free-photo](https://github.com/user-attachments/assets/7b652f81-8d15-4de5-8a27-19f4bbfab8be)
