@@ -1,8 +1,8 @@
 ![vmware305_0](https://github.com/user-attachments/assets/c41101fc-5681-44c6-98da-b5f1f1a3eba1)
 
 * [What is the CLI?](https://en.wikipedia.org/wiki/Command-line_interface)
-
-* [What is the command prompt?](https://en.wikipedia.org/wiki/Cmd.exe)
+  - [What is the command prompt?](https://en.wikipedia.org/wiki/Cmd.exe)
+  - [List of DOS commands](https://en.wikipedia.org/wiki/List_of_DOS_commands)
 
 * [What is a resource monitor?](https://en.wikipedia.org/wiki/Resource_Monitor)
 
