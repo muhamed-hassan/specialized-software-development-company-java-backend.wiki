@@ -15,6 +15,7 @@
   - [Microsoft.Windows.Server.2008.The.Complete.Reference](https://drive.google.com/file/d/1C0D3UpWJjp_pPJiQ34EiWfaUTlM51YiX/view?usp=share_link)
   - [Windows Server Administration Fundamentals](https://drive.google.com/file/d/1RKRlvBDDUAF_PwSE06NK7fxtEjUSoFRU/view?usp=share_link)
   - [Download windows-server x64 bits for self-study on your PC](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2016)
+    - [How to make a bootable windows‐server USB drive using rufus](https://github.com/muhamed-hassan/internal-it-unit/wiki/How-to-make-a-bootable-windows%E2%80%90server-USB-drive-using-rufus)
 
 * VMware
   - [VMware Cookbook](https://github.com/user-attachments/files/18569508/VMwareCookbook.pdf)
