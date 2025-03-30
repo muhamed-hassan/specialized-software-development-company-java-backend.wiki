@@ -10,8 +10,6 @@
 
 * [What is a service control manager?](https://en.wikipedia.org/wiki/Service_Control_Manager)
 
-* [What is the RDP?](https://en.wikipedia.org/wiki/Remote_Desktop_Protocol)
-
 * [Windows Server](https://en.wikipedia.org/wiki/Windows_Server)
   - [Windows Server 2012 - Up and Running](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/files/10719175/Lynn.S.-.Windows.Server.2012.-.Up.and.Running.-.2012.pdf)
   - [Using Windows Server 2016 Essentials](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/files/10719195/Walsh.T.-.Using.Windows.Server.2016.Essentials.-.2017.PDF)
@@ -31,7 +29,9 @@
 
 ***
 
-# How to connect from your machine into a remote server:
+# [What is the RDP?](https://en.wikipedia.org/wiki/Remote_Desktop_Protocol)
+
+## How to connect from your machine into a remote server:
 
 ![image x](https://github.com/user-attachments/assets/bb352273-7b76-468a-9fa4-047e12ee6d74)
 
