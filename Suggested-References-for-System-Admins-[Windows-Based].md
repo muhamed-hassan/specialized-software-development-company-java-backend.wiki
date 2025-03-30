@@ -8,6 +8,8 @@
 
 * [What is a task manager?](https://en.wikipedia.org/wiki/Task_Manager_(Windows))
 
+* [What is a service control manager?](https://en.wikipedia.org/wiki/Service_Control_Manager)
+
 * [Windows Server](https://en.wikipedia.org/wiki/Windows_Server)
   - [Windows Server 2012 - Up and Running](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/files/10719175/Lynn.S.-.Windows.Server.2012.-.Up.and.Running.-.2012.pdf)
   - [Using Windows Server 2016 Essentials](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/files/10719195/Walsh.T.-.Using.Windows.Server.2016.Essentials.-.2017.PDF)
