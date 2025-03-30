@@ -31,7 +31,7 @@
 
 # [What is the RDP?](https://en.wikipedia.org/wiki/Remote_Desktop_Protocol)
 
-## How to connect from your machine into a remote server:
+## How to connect from your machine into a remote server that is within the same network:
 
 ![image x](https://github.com/user-attachments/assets/bb352273-7b76-468a-9fa4-047e12ee6d74)
 
