@@ -28,3 +28,11 @@
 ![Windows-Server-1](https://github.com/user-attachments/assets/8dc22012-4145-4897-8693-85e4781e65c6)
 
 ![MSSQL-1](https://github.com/user-attachments/assets/7f96b8bd-772e-422b-827a-f14ebcba11a1)
+
+***
+
+# How to connect from your machine into a remote one that has windows-server OS installed:
+
+![image x](https://github.com/user-attachments/assets/bb352273-7b76-468a-9fa4-047e12ee6d74)
+
+![image y](https://github.com/user-attachments/assets/0ab723aa-9f18-4a4f-a2d8-0823da8e8e67)
