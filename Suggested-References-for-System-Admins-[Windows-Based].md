@@ -4,6 +4,10 @@
   - [What is the command prompt?](https://en.wikipedia.org/wiki/Cmd.exe)
   - [List of DOS commands](https://en.wikipedia.org/wiki/List_of_DOS_commands)
 
+* Using [notepad ++](https://notepad-plus-plus.org/) 
+
+* How to write [batch files](https://en.wikipedia.org/wiki/Batch_file)
+
 * [What is a resource monitor?](https://en.wikipedia.org/wiki/Resource_Monitor)
 
 * [What is a task manager?](https://en.wikipedia.org/wiki/Task_Manager_(Windows))
