@@ -106,6 +106,10 @@
 
 ![07053-3-d blue_1](https://github.com/user-attachments/assets/11f55b41-9e0c-406f-b49e-4204bdf9a614)
 
+![6585305a-0652-46c5-9327-f9bed34c42d1 602b917e6186324ddded208635e184ee](https://github.com/user-attachments/assets/59653ec6-6154-4bfa-8d0e-84959736eba8)
+
+![s-l1200](https://github.com/user-attachments/assets/e538f38d-2511-4b2b-ae43-1b38bba39279)
+
 ***
 
 # Wearing weird style of pants will make you a whore or a countryside slut which is not recommended:
