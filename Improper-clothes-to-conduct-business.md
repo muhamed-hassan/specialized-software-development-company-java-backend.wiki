@@ -2,8 +2,6 @@
 
 ![1-1](https://github.com/user-attachments/assets/39bcc6f7-1bb3-42ba-bca8-fca6d095ddc6)
 
-![8](https://github.com/user-attachments/assets/b661023a-e019-4e31-9a82-a0ba518711a9)
-
 ![beautiful-young-woman-standing-in-full-growth-in-different-formal-clothes-woman-in-elegant-and-casual-clothes-basic-wardrobe-illustration-isolated-vector](https://github.com/user-attachments/assets/1a9d1955-5d6e-439a-85c7-9c1afa047d0c)
 
 ![Business-Casua-examplesl](https://github.com/user-attachments/assets/ad59fe7e-f19f-4ae9-adb0-38571c1fc9d7)
@@ -12,15 +10,11 @@
 
 ![comfortable-and-stylish-work-clothing](https://github.com/user-attachments/assets/f2f471fc-c618-4f4c-9284-d72838e3d675)
 
-![semi-formal-dress-code-on-the-formality-spectrum](https://github.com/user-attachments/assets/de718faf-5419-4608-b5fc-e4b2e391407b)
-
 ![ZhScahrFxhpPBYik_Semi-Formalvs FormalAttireGraphicPrompts_Graphic#1c](https://github.com/user-attachments/assets/ce82abb5-19d1-48c7-bcf3-6f3a02f51079)
 
 ![ZhSfAhrFxhpPBYi6_Semi-Formalvs FormalAttireGraphicPrompts_Graphic#2c](https://github.com/user-attachments/assets/23ac1da4-2ee3-47b1-a56b-c19438978b44)
 
 ![ice-white-omani-jubbah_2000x](https://github.com/user-attachments/assets/8b9a2c07-e3f6-4963-922d-4c0295ecb559)
-
-![ich-003-1-wine-puce-pink-a](https://github.com/user-attachments/assets/d51cb412-2800-4904-a242-08e65657a545)
 
 ![image_5626c7b2-e0f7-44f6-8e30-fddc7e3bd2cb](https://github.com/user-attachments/assets/f2c6f3b5-8d3d-435c-9b8f-e2a2d3818d51)
 
