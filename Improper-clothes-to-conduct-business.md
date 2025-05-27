@@ -104,6 +104,14 @@
 
 ![s-l1200](https://github.com/user-attachments/assets/e538f38d-2511-4b2b-ae43-1b38bba39279)
 
+![87ee4297-5a12-4655-9920-4a481ac3a74d](https://github.com/user-attachments/assets/069b75da-1c73-41e7-9e9d-ff280ce1ee41)
+
+![2023-01-07-00 31 10-3009884964380369597_995792816-1](https://github.com/user-attachments/assets/bc0f5f71-727a-45a3-94ca-ef84f71c88ed)
+
+![Men_Tattoo_18_1024x1024](https://github.com/user-attachments/assets/3323c1df-6930-43b6-a1b6-81367c82077d)
+
+![men-tattoo-ideas04](https://github.com/user-attachments/assets/81002bdf-5827-4ef5-9241-5ea6ca0fb358)
+
 ***
 
 # Wearing weird style of pants will make you a whore or a countryside slut which is not recommended:
