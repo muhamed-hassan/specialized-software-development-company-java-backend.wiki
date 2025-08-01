@@ -1,6 +1,8 @@
 # Some samples from countryside savage dogs that steals a person's freedom by letting it wear uncomfortable clothes in civilian jobs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
 
-[Dress code of slaves ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-slaves)
+* [Dress code of slaves ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-slaves)
+
+* [Dress code of thugs ☠ 🏳️‍🌈](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-thugs)
 
 ![ice-white-omani-jubbah_2000x](https://github.com/user-attachments/assets/8b9a2c07-e3f6-4963-922d-4c0295ecb559)
 
@@ -38,53 +40,19 @@
 
 ![08189d506158477b574fc3c2400074fd](https://github.com/user-attachments/assets/b53fcba4-6cd1-43a9-86a6-0355d9a1dfd1)
 
-![02180273049-a1](https://github.com/user-attachments/assets/d349c13b-d6fa-4131-a8f3-3362ec6a2a61)
-
-![991112878116_01](https://github.com/user-attachments/assets/6bc629f8-41fb-4146-b443-2943a2248b3a)
-
 ![Black-Muslim-Dress-for-Women-Eid-Middle-East-Ara](https://github.com/user-attachments/assets/255154af-0b71-482a-99b8-d2643b06b818)
 
 ![e4d801c6d2cb2a462502fc4543ba6933](https://github.com/user-attachments/assets/7c1eeeea-3568-4128-9901-772ea13fcaa4)
 
 ![f59517fe65d7647808a43cced842d9ef](https://github.com/user-attachments/assets/67bd916b-e78d-4bd0-af94-fae3ba39a450)
 
-![female-red-floral-print-plunge-tie-waist-midi-dress](https://github.com/user-attachments/assets/5fa5df57-d8b3-4c00-9b48-d1e76d362794)
-
 ![image18_1_6](https://github.com/user-attachments/assets/1cf194ca-15ed-434c-832d-3fd6ef10ad98)
-
-![08101522101-c](https://github.com/user-attachments/assets/cb365712-a9ad-4602-b967-b8a461ff83f9)
-
-![LETE00018OFFWHITE_2_8cd72bcd-2421-4450-a35c-d6b9d861433b](https://github.com/user-attachments/assets/08eb32d6-7476-4e23-a998-f106e4ea43e6)
-
-![6f830748-81c5-4000-a117-84081969f99e1553518714463-1](https://github.com/user-attachments/assets/43f2ccaf-a093-4405-97b9-d2dd6d018d60)
-
-![06594654003-c](https://github.com/user-attachments/assets/d8a5ae88-8aaa-4505-a698-beb31f370b59)
 
 ![07053-3-d blue_1](https://github.com/user-attachments/assets/11f55b41-9e0c-406f-b49e-4204bdf9a614)
 
 ![6585305a-0652-46c5-9327-f9bed34c42d1 602b917e6186324ddded208635e184ee](https://github.com/user-attachments/assets/59653ec6-6154-4bfa-8d0e-84959736eba8)
 
 ![s-l1200](https://github.com/user-attachments/assets/e538f38d-2511-4b2b-ae43-1b38bba39279)
-
-![87ee4297-5a12-4655-9920-4a481ac3a74d](https://github.com/user-attachments/assets/069b75da-1c73-41e7-9e9d-ff280ce1ee41)
-
-![2023-01-07-00 31 10-3009884964380369597_995792816-1](https://github.com/user-attachments/assets/bc0f5f71-727a-45a3-94ca-ef84f71c88ed)
-
-![Men_Tattoo_18_1024x1024](https://github.com/user-attachments/assets/3323c1df-6930-43b6-a1b6-81367c82077d)
-
-![men-tattoo-ideas04](https://github.com/user-attachments/assets/81002bdf-5827-4ef5-9241-5ea6ca0fb358)
-
-***
-
-# Wearing weird style of pants will make you a whore or a countryside slut which is not recommended:
-
-![S743836297bc94ad4b51130383a7f7c6ef](https://github.com/user-attachments/assets/1fab7d44-0081-481d-a821-c33752055402)
-
-![112354273-ALT2](https://github.com/user-attachments/assets/895705d1-9a3c-4068-8725-2fd80e6d59ff)
-
-![112354319-HERO](https://github.com/user-attachments/assets/7187c079-39a4-4cac-9827-afaad411caa1)
-
-![1068448403](https://github.com/user-attachments/assets/711fc969-fb01-46e1-977f-334bfc93ae5c)
 
 ***
 ***
