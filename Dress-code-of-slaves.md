@@ -1,4 +1,8 @@
-![Hasidic_Men_on_Street](https://github.com/user-attachments/assets/6a1827da-8d1d-447b-b695-e50f3cf19ac7)v
+![Hasidic_Men_on_Street](https://github.com/user-attachments/assets/6a1827da-8d1d-447b-b695-e50f3cf19ac7)
+
+![clothes1](https://github.com/user-attachments/assets/4af602a4-2ee4-4081-8738-47c00064c206)
+
+![Grand_Rebbes](https://github.com/user-attachments/assets/f9294603-e052-4e96-ba2d-d69ede3930bc)
 
 ![1-1](https://github.com/user-attachments/assets/39bcc6f7-1bb3-42ba-bca8-fca6d095ddc6)
 
