@@ -1,5 +1,7 @@
 # Some samples from countryside savage dogs that steals a person's freedom by letting it wear uncomfortable clothes in civilian jobs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
 
+[Dress code of slaves ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-slaves)
+
 ![ice-white-omani-jubbah_2000x](https://github.com/user-attachments/assets/8b9a2c07-e3f6-4963-922d-4c0295ecb559)
 
 ![image_5626c7b2-e0f7-44f6-8e30-fddc7e3bd2cb](https://github.com/user-attachments/assets/f2c6f3b5-8d3d-435c-9b8f-e2a2d3818d51)
