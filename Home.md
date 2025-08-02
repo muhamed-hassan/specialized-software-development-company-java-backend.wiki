@@ -26,7 +26,7 @@
 
 # [Organization chart:](https://en.wikipedia.org/wiki/Organizational_structure)
 
-![Organization chart](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Organization%20Chart%20%5BJava%20backend%20-%20software%20development%20specialized%20company%5D.png)
+![Organization Chart  Java backend - software development specialized company](https://github.com/user-attachments/assets/ee9899eb-a773-4820-b353-7f1e48837fe7)
 
 ## Illegal ⚠ drinks (alcoholic 🥃 🍻 🥂) and drugs and smoking 🚭 are not allowed inside the facility, [also employees with such illegal fucken habits are not allowed in such facility](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
 
