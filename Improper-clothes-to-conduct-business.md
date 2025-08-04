@@ -6,6 +6,8 @@
 
 * [Dress code of nomad ☠ 💩](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-nomad)
 
+* [Samples of bad footwear ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Samples-of-bad-footwear)
+
 ***
 ***
 
