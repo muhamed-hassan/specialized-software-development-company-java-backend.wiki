@@ -8,6 +8,8 @@
 
 * [Samples of bad footwear ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Samples-of-bad-footwear)
 
+* [Samples of improper body's accessories that belongs to thugs ☠ 🏳️‍🌈](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Samples-of-improper-body's-accessories-that-belongs-to-thugs)
+
 ***
 ***
 
