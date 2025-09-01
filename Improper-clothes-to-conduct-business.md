@@ -3,6 +3,7 @@
 * [Dress code of slaves ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-slaves)
 
 * [Dress code of thugs ☠ 🏳️‍🌈](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-thugs)
+  - [Hats of perverts](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Hats-of-perverts)
 
 * [Dress code of nomad ☠ 💩](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-nomad)
 
