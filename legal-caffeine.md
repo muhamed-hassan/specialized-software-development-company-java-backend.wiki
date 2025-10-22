@@ -1,3 +1,7 @@
+# [Bad drinks that cause bad smell and farting to be avoided 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Bad-drinks-that-cause-bad-smell-and-farting-to-be-avoided)
+
+***
+
 ![71PER2rhw4L _AC_SL1500_](https://github.com/user-attachments/assets/59813c77-12a3-40c8-9eba-cba6efb720f4)
 
 ![91h1gX9pAJL _AC_SL1500_](https://github.com/user-attachments/assets/b683f2f9-2233-4a7d-a88f-f352841d7940)
