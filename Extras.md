@@ -1,6 +1,6 @@
 # Organization chart:
 
-![Organization Chart  C# backend - software development specialized company](https://github.com/user-attachments/assets/8659add0-a0dc-40b5-ae38-02f269a77c17)
+![Organization Chart  C# backend - software development specialized company](https://github.com/user-attachments/assets/0068faef-6927-4ac5-8f5f-93c2fc690bdb)
 
 ***
 
