@@ -1,6 +1,6 @@
 # Organization chart:
 
-![Organization Chart  C++ - software development specialized company](https://github.com/user-attachments/assets/4f1dd997-0875-482a-b043-fc897af990be)
+![Organization Chart  C++ - software development specialized company](https://github.com/user-attachments/assets/161deb59-a0d6-42bd-8ce9-8adfac377ffa)
 
 ***
 
