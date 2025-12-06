@@ -106,8 +106,3 @@ Just think about the future, How many industry will be revolutionized due to the
 
 # Life wisdom to avoid hitting the wall again and again, Which means wasting human resources and money and others.
 
-### Physicist: [Albert_Einstein](https://en.wikipedia.org/wiki/Albert_Einstein)
-
-![1667508309960](https://user-images.githubusercontent.com/17825804/204983786-498273d5-4cba-41b6-b520-10257dcde075.jpeg)
-![1712926908349](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/b2ba7f21-3d63-4431-8ee0-0945aaa3c6f6)
-
