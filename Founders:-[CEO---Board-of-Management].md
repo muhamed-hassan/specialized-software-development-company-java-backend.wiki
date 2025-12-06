@@ -48,7 +48,7 @@ Fight **legally/ethically** till you drop 💪 🧠. Know the game rules [(Syste
 
 ### By the way:
 
-* **`job market`** belongs to a [country](https://en.wikipedia.org/wiki/Country) because it use it to manage its [economy](https://en.wikipedia.org/wiki/Economy) effectively NOT the mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA investors (business owners)
+* **`job market`** belongs to a [country](https://en.wikipedia.org/wiki/Country) because it use it to manage its [economy](https://en.wikipedia.org/wiki/Economy) effectively NOT the mother fuckers [✡️ ancient tribes](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) AKA investors (business owners)
   - **`job market`** contains:
     - [Governmental](https://en.wikipedia.org/wiki/Government) entities
       - [ministries](https://en.wikipedia.org/wiki/Ministry_(collective_executive)) 🏬 regardless of each specialization,
@@ -72,7 +72,7 @@ Fight **legally/ethically** till you drop 💪 🧠. Know the game rules [(Syste
 
 ***
 
-Mother fuckers [ancient tribes](https://en.wikipedia.org/wiki/Uncontacted_peoples) AKA investors (business owners) are identified via some keywords in their illegal/unethical job contracts like: 
+Mother fuckers [✡️ ancient tribes](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) AKA investors (business owners) are identified via some keywords in their illegal/unethical job contracts like: 
 
 * probation-period and 
 * notice-period and 
