@@ -70,9 +70,7 @@ The **cube replacement** represents the **`main function (activity) of the corpo
 
 ***
 
-# Adopted [Architecture](https://en.wikipedia.org/wiki/Frontend_and_backend) Overview:
-
-![Software_Development_Specialization](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/blob/master/docs/Software_Development_Specialization.png)
+Different specializations to eliminate the dirty business and manipulation which are done via mother fuckers thieves terrorists who steals the mental efforts of human resources and kill them later when they become old - also this way of specialization the human resource will grow steady in his/her career path, so the depth and breadth will grow up proportional with time in the proper direction besides becoming stable in his/her life and benefits his/her society.
 
 ***
 ***
@@ -85,11 +83,7 @@ Another sample of [fake training institute 🏳️‍🌈](https://youtube.com/@
 
 Another sample of [fake-private-university](https://www.miu.edu/) that is managed by foreigners which bring students from abroad to fill fakely the local american-job-market by them. WTF is this ???. 
 
-Check my version of aligning them with different career paths in action AKA our fucken life needs:
-
-* [Development roles](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
-* [System administration roles](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
-* [Quality assurance roles](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester))
+Check [**my version**](https://github.com/muhamed-hassan/safe_planet/wiki/What-are-corporate-training-programs%3F) of aligning them with different career paths in action AKA our fucken life needs.
 
 ***
 ***
