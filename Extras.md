@@ -1,6 +1,6 @@
 # Organization chart:
 
-![Organization Chart  C# backend - software development specialized company](https://github.com/user-attachments/assets/f0a1f72e-acb5-4aee-9d18-6ec3e401e3c5)
+![Organization Chart  C# backend - software development specialized company](https://github.com/user-attachments/assets/46f8c363-637f-4f42-b0d6-6af78e3d8472)
 
 ***
 
@@ -12,8 +12,6 @@
   - [Suggested references](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Suggested-References-for-System-Admins-%5BWindows-Based%5D) for `System Admins [Windows Based]`
 
 * [SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server)
-
-* **NO Planned** [Message Broker](https://en.wikipedia.org/wiki/Message_broker) HERE since the beginning, However we depend on [Sun Technologies](https://en.wikipedia.org/wiki/Sun_Microsystems) to fit our business needs according to our use cases on hand.
 
 ***
 
