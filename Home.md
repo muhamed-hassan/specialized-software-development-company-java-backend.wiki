@@ -53,20 +53,29 @@ The **cube replacement** represents the **`main function (activity) of the corpo
 # Resources planning notes [full-time till retirement 60 years]:
 
 * [Founders: [CEO + Board of Management]](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Founders:-%5BCEO---Board-of-Management%5D)
+
 * Start initiation other departments (units/cubes)
+
 * Bring resources with support of specialized recruitment/hr companies, then do a deal with them to maintain data for [privacy](https://en.wikipedia.org/wiki/Information_privacy) and [confidentiality](https://en.wikipedia.org/wiki/Confidentiality) purposes
   - **`FYA:`** 
     - [International Privacy Law](https://en.wikipedia.org/wiki/Privacy_law) AND 
     - [International Information Privacy Law](https://en.wikipedia.org/wiki/Information_privacy_law)
+
 * Do orientation sessions to every department along with its resources so they will be aware about the company and their mission upon arrival as newcomers
+
 * [Brand yourself](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Branding-yourself).
+
 * Start looking for [enterprise level](https://en.wikipedia.org/wiki/Enterprise_software#Enterprise_system) projects (governmental services like [telecom providers](https://en.wikipedia.org/wiki/Telecommunications) and large client services like banks who are centrally controlled via the [central bank](https://en.wikipedia.org/wiki/Central_bank) can be automated using information technology theories which get acquired via universities worldwide) with support of people who should attend the [contract deal](https://en.wikipedia.org/wiki/Contract), so they can [study if the project feasible or not](https://en.wikipedia.org/wiki/Feasibility_study)
+
 * No need to use [CLOUD ☁️](https://www.youtube.com/watch?v=9ORknPCFBCM) providers (aws, azure, gcp, ...) 🏳️‍🌈 🏴‍☠️ 🤠 💩 👎 🍻 🎰 🏩 📽 🎥 🎞 🚽 for [data governance](https://en.wikipedia.org/wiki/Data_governance) and [privacy](https://en.wikipedia.org/wiki/Privacy) purposes besides turning the `System Admins [Linux Based]` into _data entry employees 😥 😡 🤬_ which is unethical act, also data is stored in another country (piece from their land) which means stealing its underlying infrastructure where the servers are located like the electricity consumption beside its a people's data which shall be stored within its own country with its own data centers within the same land. ONLY private data centers will be used besides it will be cost effective and `System admins [Linux based]` will have full control
+
 * [Service oriented architecture](https://en.wikipedia.org/wiki/Service-oriented_architecture) shall be adopted which is known recently as [microservices](https://en.wikipedia.org/wiki/Microservices)
+
 * [Corporation Security Mechanisms](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Corporation-Security-Mechanisms)
+
 * [Corporate Internships](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Corporate-Internship-Programs) after full stabilization and delivering 1 successful project to the society.
+
 * Notes about [Operations Unit.](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Operations-Unit)
-* [R&D center](https://en.wikipedia.org/wiki/Research_and_development) who belongs to a LEGAL university which is subject to a governing system is [Sun Microsystems](https://en.wikipedia.org/wiki/Sun_Microsystems)
 
 ***
 
