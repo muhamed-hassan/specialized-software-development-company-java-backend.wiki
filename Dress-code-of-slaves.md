@@ -6,17 +6,9 @@
 
 ![1-1](https://github.com/user-attachments/assets/39bcc6f7-1bb3-42ba-bca8-fca6d095ddc6)
 
-![beautiful-young-woman-standing-in-full-growth-in-different-formal-clothes-woman-in-elegant-and-casual-clothes-basic-wardrobe-illustration-isolated-vector](https://github.com/user-attachments/assets/1a9d1955-5d6e-439a-85c7-9c1afa047d0c)
-
-![Business-Casua-examplesl](https://github.com/user-attachments/assets/ad59fe7e-f19f-4ae9-adb0-38571c1fc9d7)
-
 ![business-casual-style-men-shoe-formality-scale](https://github.com/user-attachments/assets/f10609cd-1644-48e8-b5bc-53e18ec80e22)
 
 ![comfortable-and-stylish-work-clothing](https://github.com/user-attachments/assets/f2f471fc-c618-4f4c-9284-d72838e3d675)
-
-![ZhScahrFxhpPBYik_Semi-Formalvs FormalAttireGraphicPrompts_Graphic#1c](https://github.com/user-attachments/assets/ce82abb5-19d1-48c7-bcf3-6f3a02f51079)
-
-![ZhSfAhrFxhpPBYi6_Semi-Formalvs FormalAttireGraphicPrompts_Graphic#2c](https://github.com/user-attachments/assets/23ac1da4-2ee3-47b1-a56b-c19438978b44)
 
 ![s-l1200](https://github.com/user-attachments/assets/69120362-570a-49d2-bbda-cfcdbed1f1f2)
 
@@ -67,14 +59,6 @@
 ![light-gray-flannel-business-suit-with-double-monks-outfit-idea-960x1075@2x](https://github.com/user-attachments/assets/fb729b88-38e2-4404-9f7c-7aec65e6c523)
 
 ![what-to-wear-to-fall-winter-interviews-business-formal-workwear-suit-dress1](https://github.com/user-attachments/assets/5b194758-1403-405c-9cda-14bd5cae46ac)
-
-![a7ded410faaafdfaf413b40413ff0b24](https://github.com/user-attachments/assets/8ff328fd-5f6c-44d3-b5fa-42de3f3c8281)
-
-![61aB5PsuZsL _AC_SX466_](https://github.com/user-attachments/assets/28551f87-7ae2-4e17-941a-2ec0f40ca3a8)
-
-![61aTnSf04eL _AC_SY550_](https://github.com/user-attachments/assets/ab14c449-14c7-4196-9b0d-86d9add29259)
-
-![61ECwrk5TNL _AC_SY550_](https://github.com/user-attachments/assets/3b4b9d6c-ddd9-47f4-acb8-7e68955e9e6c)
 
 ![61ki3yHEprL _AC_SX569_](https://github.com/user-attachments/assets/e13fb6c0-7f71-444f-9421-d5b2bfb5913c)
 
