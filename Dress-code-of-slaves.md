@@ -77,3 +77,7 @@
 ![Ruby-Radiance-Red-Satin-Mini-Dress-1_e8a6ec03-89d2-4b73-9092-12e20adac71a](https://github.com/user-attachments/assets/b8c29672-3a8e-4e66-972a-b5e53e1dfcf9)
 
 ![GettyImages-2174607720-5a6492d825844bf88127d6a3fc5edbad](https://github.com/user-attachments/assets/677362fc-8bb3-47b5-bebe-310754bc6427)
+
+![AdeleFuchsia8_3024x](https://github.com/user-attachments/assets/d6ec0b10-baf2-4b81-9188-992f8ade7c6b)
+
+![cd307_hotpink](https://github.com/user-attachments/assets/d1f94917-38cd-429b-a7e1-582b2e97390c)
