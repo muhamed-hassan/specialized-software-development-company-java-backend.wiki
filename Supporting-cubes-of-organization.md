@@ -1,4 +1,6 @@
-![vityaz_by_maxprodanov_dc9vysf-pre](https://github.com/user-attachments/assets/5474c312-b36b-4695-b214-1940eccac240)
+![Crater20National%20Park_GettyImages-979086146](https://github.com/user-attachments/assets/17bc16cc-756a-46c1-bb82-a4afcde0513c)
+
+***
 
 # Those units (departments) can be attached to other types of organizations regardless of their main function:
 
