@@ -1,9 +1,3 @@
-![13781](https://github.com/user-attachments/assets/4240da60-2e4c-4240-8ff6-2ed3b5b4686a)
-
-![250441-Glamour-Bunny-Business-38645-Dianne-Blouse-White-220726-042M-upload](https://github.com/user-attachments/assets/e6ce2495-e99a-4449-9498-d8d27d3860c6)
-
-![7ad73986cd6f44a2ad66b833219ae8f0](https://github.com/user-attachments/assets/5de5051f-4f92-41a9-8e69-2d8aea43cdaf)
-
 ![01150207712-a2d](https://github.com/user-attachments/assets/dec421a7-ed17-47bb-aca2-7ab614f83ac8)
 
 ![A86880013-dynamic1-pdp](https://github.com/user-attachments/assets/274e4e87-abe9-4581-9f19-fc5749c5f6f1)
@@ -13,10 +7,6 @@
 ![BLOUSE0835_1](https://github.com/user-attachments/assets/17654213-9f0e-4fd5-971b-31fe07778722)
 
 ![cropped-loose-fit-blouse-with-wide-sleeves](https://github.com/user-attachments/assets/9873312d-4c26-4018-973d-4927c13b18ac)
-
-![lsh476-nvyxx_courtney_1](https://github.com/user-attachments/assets/8a9245dd-627d-4090-8f83-e537e1871487)
-
-![Poppy_Blouse_1](https://github.com/user-attachments/assets/a6e2dbd1-3a65-4ae4-bff5-b47eb1f0d7c6)
 
 ![87066372_05](https://github.com/user-attachments/assets/50a9dbd2-e267-4e8f-a94b-e5043968a076)
 
@@ -57,12 +47,6 @@
 ![67e4647da5d91422000c822e-kallspin-men-s-wool-blended-cable-knit](https://github.com/user-attachments/assets/3d3f04ab-b9b2-4dfc-8209-fe33374a4888)
 
 ![DST015_CEM_001_W24_24-10-16_RT_24-10-17_C](https://github.com/user-attachments/assets/fcf7b01f-3319-4e56-a166-6621360fc99e)
-
-![il_fullxfull 3934450932_7l8l](https://github.com/user-attachments/assets/9165d22e-b480-4fe3-8cff-3cf97935e86d)
-
-![20_c75ac9a8-2b87-4bf6-8efe-56dd438cd3f6](https://github.com/user-attachments/assets/5dc248c6-9df2-4027-9d14-1157169992cb)
-
-![thelmna_blouse_delicatefloral](https://github.com/user-attachments/assets/59b95d12-7487-45cc-a3da-9058cbb5d8ce)
 
 ![VF-0182-GREN_1_c3d42e5c-8006-49b8-aada-e7ab631cc019](https://github.com/user-attachments/assets/8fec9859-1ff6-4e3a-afee-c7e98a2fe2fd)
 
