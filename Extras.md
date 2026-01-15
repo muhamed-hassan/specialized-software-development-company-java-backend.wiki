@@ -29,5 +29,7 @@
 
 * Employees and internal systems as [factories](https://en.wikipedia.org/wiki/Factory) regardless its specialization because it's considered as a black-box that has no users interactions at all, however there is an organization-to-organization integration from that internal type till it reaches an integration with something from external type.
 
-![di8sheo-fb5ace4a-c4f1-4e29-aa95-bd2898ce8fb7](https://github.com/user-attachments/assets/35dabcd1-fee8-4be7-a5be-71ad85870259)
+***
+
+![adobestock_360279248](https://github.com/user-attachments/assets/220d3293-33a4-4c26-a696-0b59285ff1ef)
 
