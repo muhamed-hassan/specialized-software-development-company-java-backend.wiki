@@ -75,3 +75,5 @@
 ![Wedding-Suits-Tuxedos-For-LGBTQ-Women](https://github.com/user-attachments/assets/8b203431-067d-4785-884c-efe8d750574e)
 
 ![Ruby-Radiance-Red-Satin-Mini-Dress-1_e8a6ec03-89d2-4b73-9092-12e20adac71a](https://github.com/user-attachments/assets/b8c29672-3a8e-4e66-972a-b5e53e1dfcf9)
+
+![GettyImages-2174607720-5a6492d825844bf88127d6a3fc5edbad](https://github.com/user-attachments/assets/677362fc-8bb3-47b5-bebe-310754bc6427)
