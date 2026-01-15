@@ -1,3 +1,7 @@
+**Starting point:** The decisions of the UN, then the parliament's employees of each country shall start solving the society problems as unemployment using the guidance of the UN.
+
+***
+
 # Both [CEO](https://www.youtube.com/watch?v=5NobwY69EWw) and [board of management](https://en.wikipedia.org/wiki/Board_of_directors) can be brought from:
 
 * 1 [professor](https://en.wikipedia.org/wiki/Professor) who holds a bloody hell strong 💪 record in [`information systems`](https://en.wikipedia.org/wiki/Information_system) who ACTs as [CEO](https://en.wikipedia.org/wiki/Chief_executive_officer) which is mandatory to be selected wisely via the Board of Management AND 
