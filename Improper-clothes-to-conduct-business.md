@@ -1,6 +1,6 @@
 # Some samples from countryside savage dogs that steals a person's freedom by letting it wear uncomfortable clothes in civilian jobs ✡️ ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
 
-**`بؤر تعريص فلاحى حول الكوكب`**
+**`بؤر التعريص الفلاحى حول الكوكب والتى تعد السبب الأساسى فى البطالة و الانهيار الاقتصادى و التضخم و غلاء الأسعار فى الدولة بكل دولة - للعلم أنه يتم إمداد هولاء المعرصين الجهلة بالنقود المزورة من قبل الجماعات الإرهابية التى ينتمون إليها لنشر الأفعال والعادات القذرة وتمثيل صورة وهمية للمواطن حيث يقومون بإعطاء صورة وهمية عن الفرد المعرص الذى يمتلك سيارة و شقة خارج إسكان الدولة بأراضيها المسروقة من قبل القطاع الخاص`**
 
 * [Dress code of slaves](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-slaves)
 
