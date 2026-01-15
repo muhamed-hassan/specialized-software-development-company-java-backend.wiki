@@ -1,4 +1,4 @@
-**Starting point:** The decisions of the UN, then the parliament's employees of each country shall start solving the society problems as unemployment using the guidance of the UN.
+**Starting point:** The decisions of the UN, then the [parliament](https://en.wikipedia.org/wiki/Parliament)'s employees of each country shall start solving the society problems as unemployment using the guidance of the UN.
 
 ***
 
