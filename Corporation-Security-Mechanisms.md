@@ -6,4 +6,6 @@ Note that no need to log the `8 working hours` because thieves who have no educa
 
 The work is based on trust and given word and project's objectives to be met AKA delivery.
 
-![dhq1bav-b67a2afc-01d8-4b8b-8a3d-f73cb12bb165](https://github.com/user-attachments/assets/c2280285-ce70-4810-a616-54acabb3d878)
+***
+
+![527977409-998e57a5-ae7f-4124-a3b0-b50c0c0321ae](https://github.com/user-attachments/assets/5cbffb86-fe56-40ce-8210-8dd8d134aa7d)
