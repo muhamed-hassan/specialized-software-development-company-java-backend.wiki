@@ -36,68 +36,75 @@ Programming hardware devices via specific interfaces AKA write instructions over
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 170 ) And when it is said to them, "Follow what Allah has revealed," they say, "Rather, we will follow that which we found our fathers doing." Even though their fathers understood nothing, nor were they guided?` [Sura Al-Baqara - Aya 170]
 
-[**Heroes 🤔 🤣**](https://www.youtube.com/watch?v=1onjKMGZj2M)
+[**Heroes 🤔 🤣**](https://www.youtube.com/watch?v=XNAKl_D2gxc)
 
-* [Intro](https://www.youtube.com/watch?v=rg7ln3q_NBE)
-* [Sample 0](https://www.youtube.com/watch?v=Uu9aa-cgJ0w)
-* [Sample 1](https://www.youtube.com/watch?v=NR32ULxbjYc)
-* [Sample 2](https://www.youtube.com/watch?v=XNAKl_D2gxc)
+* [Sample 1](https://www.youtube.com/watch?v=Uu9aa-cgJ0w)
+
+* [Sample 2](https://www.youtube.com/watch?v=NR32ULxbjYc)
+
 * [Sample 3](https://www.youtube.com/watch?v=WWWDskI46Js)
-* [Sample 4](https://www.youtube.com/watch?v=zAVO4MobM8I)
-* [Sample 5](https://www.youtube.com/watch?v=_EhiLLOhVis)
-* [Sample 6](https://www.youtube.com/watch?v=higbeSj2hqM)
-* [Sample 7](https://www.youtube.com/watch?v=_ho4KtkyOxU)
-* [Sample 8](https://www.youtube.com/watch?v=-5Cxe62dHUM)
-* [Sample 9](https://www.youtube.com/watch?v=ShoSvwYLGFM)
-* [Sample 10](https://www.youtube.com/watch?v=2oJggUSg2YM)
-* [Sample 11](https://www.youtube.com/watch?v=voWMMrM2GRg)
+
+* [Sample 4](https://www.youtube.com/watch?v=_EhiLLOhVis)
+
+* [Sample 5](https://www.youtube.com/watch?v=higbeSj2hqM)
+
+* [Sample 6](https://www.youtube.com/watch?v=_ho4KtkyOxU)
+
+* [Sample 7](https://www.youtube.com/watch?v=voWMMrM2GRg)
+
+* [Sample 8](https://www.youtube.com/watch?v=Ya3Q9OLk25g)
+
+* [Sample 9](https://www.youtube.com/watch?v=G4VmJcZR0Yg)
+
+* [Sample 10](https://youtu.be/6CKtFztnJ9M)
 
 ***
 
-[Lovely CYBORG in movies 🤣.](https://www.youtube.com/watch?v=G4VmJcZR0Yg)
-* [Cartoon version](https://youtu.be/yP7KAeqK2kM)
+[Cyborgs](https://youtu.be/yP7KAeqK2kM)
 
-[Bad Marriage](https://youtu.be/zut_9bCKJUo)
+[Bad marriage](https://youtu.be/zut_9bCKJUo)
 
-[Mad Scientist Sample](https://www.youtube.com/watch?v=FvTwxXTaISQ)
+### [Invincible cats:](https://youtu.be/YaEG2aWJnZ8) 😹 👓 👠 ⛑ 👗 👛 💄 💍 🎈 🎀 🎠
 
-[Power rangers fagots in IT/Software Companies](https://youtu.be/MhPMdUiFREY)
-
-[Invincible Cats](https://youtu.be/YaEG2aWJnZ8)
 * [Sample in action 🙀 🤡](https://youtu.be/P6hy-y_L7Vk)
+
 * [Wow 😼, Super Cat made to conquer 🤜 the world. 🤔](https://youtu.be/62T5bPlmdLA)
-* [Time Machine 🤣](https://youtu.be/lq9hzALa4Po)
-* [Barbie Toys 😹 👓 👠 ⛑ 👗 👛 💄 💍 🎈 🎀 🎠](https://youtu.be/QQSL2oQtNAQ)
+
+* [Time machine 🤣](https://youtu.be/lq9hzALa4Po)
+
 * [Gang 😼 😼 😼](https://youtu.be/x6AmHkGQO-U)
+
 * [Gladiators 👻 💩 🙈 🙉 🙊 👎 🏆 🥋](https://youtu.be/-c1zYBeP6ms)
+
 * [Sharshou7a 🤪 👸 with loud voice](https://youtu.be/C4GGx--QFr8)
+
 * [Young lady with underwear 👙](https://youtu.be/cpDYnfbD8lc)
+
 * [The Powerpuff 🎠 Girls](https://youtu.be/BwFsr37TLu0)
-* [Naughty Spies 😎](https://youtu.be/7-h8CEZPvBM)
+
+* [Naughty Spies 😎](https://www.youtube.com/watch?v=vT2LN_4X6Ec)
+
 * [Musical Kata 🥋 Tempo](https://youtu.be/N000qglmmY0)
-* [Thug](https://youtu.be/GIgLqN_rAXU)
+
+* [Thug 🥋 😼](https://youtu.be/GIgLqN_rAXU)
+
 * [أشخاص هوائية غير مستقرة نفسيأ بدون أصل أو ثوابت ومبادئهم فى الحياة مثل المجرمين والإرهابيين لأن أهوائهم وغرائزهم هى التى تحكمهم](https://youtu.be/eeQWKNhFfPQ)
   - معناه أنهم غير خاضعين لنظم وقوانين الدول كلها
   - They have a mental disease called [**Immature_personality_disorder**](https://en.wikipedia.org/wiki/Immature_personality_disorder). When have 2 choices good and bad, then why you choose bad choice and still insisting on it.
   - [Unknown kid 0](https://youtu.be/PUdyuKaGQd4)
   - [Unknown kid 1](https://youtu.be/nZscnUakuJw)
-  - [Aliens 👽](https://www.youtube.com/playlist?list=PLZdXRHYAVxTIVkiqT5N9IHcX5I4y7vCNp)
-  - [Whores 👾 🤖 👠 👢 💍 🐱](https://youtu.be/yyovIAXi5mc)
-    - [High Class Dancers](https://youtu.be/nouBXeqVbzc)
+  - [Whores 👾 🤖 👠](https://youtu.be/yyovIAXi5mc)
+    - [High class dancers](https://youtu.be/nouBXeqVbzc)
     - [Overthere](https://youtu.be/lomryqJn0Rw)
-    - [Keep your business clean 😉](https://youtu.be/Av-joFDN5aY) 
     - [Xtreme Martial Arts 😣](https://youtu.be/NR1o534DPLQ)
     - [A7la 3goul](https://youtu.be/jhJxtb0beEQ)
-    - [Barbarians](https://youtu.be/8dQkhb2_WF0)
-    - [Barbarians part 2](https://youtu.be/tQxyOS9IeK8)
-    - [Barbarians part 3](https://youtu.be/TH370egHXAw)
-    - [Barbarians part 4](https://youtu.be/pBk4NYhWNMM)
-    - [Belly Dancers](https://youtu.be/j0WaX84cflc)
-    - [Belly Dancers part 2](https://youtu.be/qyAyIpq8L9Q)
-    - [Unstoppable 🚦](https://youtu.be/bL1XNaNcwYI)
+    - [Barbie 👢 💍 🐱](https://youtu.be/pBk4NYhWNMM)
+    - Belly dancers
+      - [part 1](https://youtu.be/j0WaX84cflc) 
+      - [part 2](https://youtu.be/qyAyIpq8L9Q)
     - [Freedom fighters 😂](https://youtu.be/arYodA60oeU)
     - [WTF](https://youtu.be/3zkz4wOMmrg)
-    - [atheists ❌](https://youtu.be/eVTXPUF4Oz4)
+    - [Atheists ❌](https://youtu.be/eVTXPUF4Oz4)
 
 ***
 
