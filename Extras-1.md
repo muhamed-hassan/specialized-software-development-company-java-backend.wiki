@@ -4,19 +4,28 @@
 
 ***
 
-### Purpose:
-[Programming](https://en.wikipedia.org/wiki/Computer_program) hardware devices via specific interfaces AKA write instructions over the piece of hardware directly to do a certain function useful in life.
+## Purpose:
 
-### Examples:
-* [Electronic Hardware](https://en.wikipedia.org/wiki/Electronic_hardware)
-* [Digital Electronics](https://en.wikipedia.org/wiki/Digital_electronics)
-* [Networking Hardware](https://en.wikipedia.org/wiki/Networking_hardware)
-* [Electronic Component](https://en.wikipedia.org/wiki/Electronic_component)
-* [Military Technology](https://en.wikipedia.org/wiki/Military_technology)
-* [Computer Hardware](https://en.wikipedia.org/wiki/Computer_hardware)
+Programming hardware devices via specific interfaces AKA write instructions over the piece of hardware directly to do a certain function useful in life.
 
-### Applications:
-* Backbone of [Telecom](https://en.wikipedia.org/wiki/Telecommunications)
+## Examples:
+
+* [Electronic hardware](https://en.wikipedia.org/wiki/Electronic_hardware)
+
+* [Digital electronics](https://en.wikipedia.org/wiki/Digital_electronics)
+
+* [Networking hardware](https://en.wikipedia.org/wiki/Networking_hardware)
+
+* [Electronic component](https://en.wikipedia.org/wiki/Electronic_component)
+
+* [Military technology](https://en.wikipedia.org/wiki/Military_technology)
+
+* [Computer hardware](https://en.wikipedia.org/wiki/Computer_hardware)
+
+## Applications:
+
+* Backbone of [telecom](https://en.wikipedia.org/wiki/Telecommunications)
+
 * ... etc
 
 ***
