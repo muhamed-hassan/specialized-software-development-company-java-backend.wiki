@@ -1,4 +1,6 @@
-![di6mdon-91a36def-796b-4380-b4a3-3544f5494a7f](https://github.com/user-attachments/assets/f07e66eb-2c2a-42bb-bd64-5ca3cd8ffbc3)
+![529122826-ca0de12a-b1ba-4868-a052-6a371e6942bc](https://github.com/user-attachments/assets/a3a9f370-d28b-4121-ab21-11f7a328e5b8)
+
+***
 
 Retired professors specialized in [accounting](https://en.wikipedia.org/wiki/Accounting) 💪 as a head of `Accounting Unit` is **MANDATORY** and shall be selected via the Board of Management as other Heads.
 
