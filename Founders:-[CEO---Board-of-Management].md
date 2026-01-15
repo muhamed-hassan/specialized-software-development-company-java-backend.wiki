@@ -1,8 +1,10 @@
-Both [CEO](https://www.youtube.com/watch?v=5NobwY69EWw) and [board of management](https://en.wikipedia.org/wiki/Board_of_directors) can be brought from:
-* 1 [Professor](https://en.wikipedia.org/wiki/Professor) who holds a bloody hell strong 💪 record in [`information systems`](https://en.wikipedia.org/wiki/Information_system) who ACTs as [CEO](https://en.wikipedia.org/wiki/Chief_executive_officer) which is mandatory to be selected wisely via the Board of Management AND 
-* 1 retired security officer (military or police) is mandatory to be in the Board of Management AND
-* retired high heads in government AND 
-* retired university professors 
+# Both [CEO](https://www.youtube.com/watch?v=5NobwY69EWw) and [board of management](https://en.wikipedia.org/wiki/Board_of_directors) can be brought from:
+
+* 1 [professor](https://en.wikipedia.org/wiki/Professor) who holds a bloody hell strong 💪 record in [`information systems`](https://en.wikipedia.org/wiki/Information_system) who ACTs as [CEO](https://en.wikipedia.org/wiki/Chief_executive_officer) which is mandatory to be selected wisely via the Board of Management AND 
+
+* 1 security officer (military or police) is mandatory to be in the Board of Management AND
+
+* Professors 
   - Bring experienced software managers in the market first regardless of their title temporarily till full stabilization upon declaring the vanishment of terrorists (Thieves) in the industry.
 
 Who are university degree holders implicitly that know the benefits of reusing the science to preserve the peace and stability to our societies worldwide besides applying the justice if necessary. 
@@ -34,6 +36,7 @@ Unfortunately they can't because their bank accounts will be frozen via governme
 Those thieves have been forced to integrate into the society by providing fake jobs to get real money because their money is illusion. But their fucking process takes some time once the target is identified is vanished with time. 
 
 ### [`Money laundering`](https://en.wikipedia.org/wiki/Money_laundering):
+
 **INTERFACE OF FAKE MONEY** is the favorite 👙 😼 👻 💃 sport 🎳 🏓 🥋 🎲 ⛸ for those mother fuckers 🤐 🤓 🤖 👾 💩 😼 🙈 🙉 🙊 🤡 🤪 🐷 🦄 🐍 🐭 🎭 🎠 ancient tribes as they are always trying to bring the governing system down via a [**Coup d'état 🤡 🥋 😼**](https://en.wikipedia.org/wiki/Coup_d%27%C3%A9tat) using the savage power 🤡 of their families 🎠 which is evaporated via [**SPECIAL FORCES 🧠 💪**](https://en.wikipedia.org/wiki/Special_forces) upon identification later.
 
 **[`Allah`](https://en.wikipedia.org/wiki/Allah) and his [`prophets`](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam)** gives us the solution during the finite-test-period to have our [dignity](https://en.wikipedia.org/wiki/Dignity) kept using his [sciences](https://en.wikipedia.org/wiki/Education) which get taught to us via his prophets that get developed with time to benefit our-selves and make our lives better unlike disbelievers beside his reference which is **[`QURAN`](https://en.wikipedia.org/wiki/Quran)**. Just check the below:
@@ -104,5 +107,8 @@ Just think about the future, How many industry will be revolutionized due to the
 
 ***
 
-# Life wisdom to avoid hitting the wall again and again, Which means wasting human resources and money and others.
+**Life wisdom:** To avoid hitting the wall again and again, Which means wasting human resources and money and others.
 
+***
+
+![Aerial-View-of-Waewaetorea-Passage---Bay-of-Islands,-Northland-New-Zealand _iStock-156459554](https://github.com/user-attachments/assets/6d80f220-4d33-42c0-9969-c79e1425ce8d)
