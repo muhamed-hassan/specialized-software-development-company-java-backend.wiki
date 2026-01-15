@@ -1,15 +1,17 @@
-# Some samples from countryside savage dogs that steals a person's freedom by letting it wear uncomfortable clothes in civilian jobs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
+# Some samples from countryside savage dogs that steals a person's freedom by letting it wear uncomfortable clothes in civilian jobs ✡️ ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
 
-* [Dress code of slaves ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-slaves)
+* [Dress code of slaves](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-slaves)
 
-* [Dress code of thugs ☠ 🏳️‍🌈](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-thugs)
+* [Feminists](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Feminists)
+
+* [Dress code of thugs](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-thugs)
   - [Hats of perverts](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Hats-of-perverts)
 
-* [Dress code of nomad ☠ 💩](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-nomad)
+* [Dress code of nomad](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Dress-code-of-nomad)
 
-* [Samples of bad footwear ✡️ 🏳️‍🌈](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Samples-of-bad-footwear)
+* [Samples of bad footwear](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Samples-of-bad-footwear)
 
-* [Samples of improper body's accessories that belongs to thugs ☠ 🏳️‍🌈](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Samples-of-improper-body's-accessories-that-belongs-to-thugs)
+* [Samples of improper body's accessories that belongs to thugs](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Samples-of-improper-body's-accessories-that-belongs-to-thugs)
 
 ***
 ***
