@@ -75,6 +75,8 @@ The **cube replacement** represents the **`main function (activity) of the corpo
 
 Different specializations to eliminate the dirty business and manipulation which are done via mother fuckers thieves terrorists who steals the mental efforts of human resources and kill them later when they become old - also this way of specialization the human resource will grow steady in his/her career path, so the depth and breadth will grow up proportional with time in the proper direction besides becoming stable in his/her life and benefits his/her society.
 
+![ZC_7985-1](https://github.com/user-attachments/assets/372f0f71-0e9a-433e-9e83-7ab13f840eb5)
+
 ***
 ***
 
