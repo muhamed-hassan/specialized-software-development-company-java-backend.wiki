@@ -8,8 +8,6 @@
 
 ![191213132827-chongqing-skyline](https://github.com/user-attachments/assets/f9f80ab5-e078-4db1-9d9f-ea44238a09c5)
 
-![russiatower6](https://github.com/user-attachments/assets/1ec009e5-87f7-433d-9dfb-d7cd8029404b)
-
 ![shutterstock-114734560-huge-licensed-scaled](https://github.com/user-attachments/assets/5ea87a5e-3beb-40a9-a6ea-b229b907e71c)
 
 ![sky20_pennzoil-place_bytoddurban_ccsc1p](https://github.com/user-attachments/assets/233d7219-cee1-4747-ba6a-c3ae7987f646)
