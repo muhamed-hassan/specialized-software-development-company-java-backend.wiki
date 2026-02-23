@@ -1,5 +1,25 @@
 ![20211209-samsung-san-jose-headquarters-01](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/assets/17825804/92cd8cdf-67e9-4b45-a1ef-f8d2ed0abbb5)
 
+![GQSSTS4fo0U0YuNx](https://github.com/user-attachments/assets/8cce36c8-ec28-4c94-a757-2d8881d4de0e)
+
+![NVIDIA_Endeavor](https://github.com/user-attachments/assets/6f3af7ab-b74f-4b63-b6c1-cf7bcc0b0857)
+
+![SJM-L-SJWSANTANATECH-01-01](https://github.com/user-attachments/assets/26f6d681-8569-4ca0-904c-de2ea0724f3b)
+
+![stunning-silicon-valley-office-building-verse-design](https://github.com/user-attachments/assets/c8c4b117-e78f-45bb-97c3-87c34e687c10)
+
+![SVC_Exterior-Entry-_2021](https://github.com/user-attachments/assets/4c64a55c-1eb6-4428-b9cd-f0d4c3c39439)
+
+![unnamed](https://github.com/user-attachments/assets/a3953c8c-2781-482a-b09f-ab7341f6515d)
+
+![1920x0](https://github.com/user-attachments/assets/3b062f02-78a6-4523-a683-8b0579ed74a2)
+
+![dawn-on-hp](https://github.com/user-attachments/assets/7767524d-dfaf-4093-a973-adaad6993aa8)
+
+![google-104-1920x1080](https://github.com/user-attachments/assets/da0f41b3-f83b-472f-9eda-2f96aee29145)
+
+![Google-Stair](https://github.com/user-attachments/assets/898e0650-9e0f-45e5-b0d0-05343f43c6f0)
+
 ***
 
 **`Prerequisites`** to initiate this [corporation](https://en.wikipedia.org/wiki/Corporation) type, you need to have other **`4`** similar standalone bloody hell strong authentic corporations to do the:
