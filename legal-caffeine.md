@@ -34,3 +34,15 @@
 
 ![81el+YfzjJL _AC_SL1500_](https://github.com/user-attachments/assets/8bb5de71-b014-4657-8dd2-f8159355bf9a)
 
+***
+
+# Samples of corporate kitchens:
+
+![Vaisala-Web-primary](https://github.com/user-attachments/assets/83973c00-513d-4d4d-96a0-0ed7e187aa44)
+
+![WK_Gaggenau_Flagship_Showrooms_Worldwide_0005_16_9_6eee6b875e](https://github.com/user-attachments/assets/d1adebc9-2aca-479f-ad5f-302e1e2d0d05)
+
+![Aggreko - Dumbarton - Kitchen](https://github.com/user-attachments/assets/39009146-fba5-458c-a7a3-1f52c060ebbd)
+
+![commercial-office-kitchen-design](https://github.com/user-attachments/assets/f4e390bb-3402-4e5b-a450-bcec9a28058b)
+
