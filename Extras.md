@@ -9,7 +9,7 @@
 * [C# over .Net](https://github.com/muhamed-hassan/c-sharp-dev-foundation)
 
 * [Windows Server](https://en.wikipedia.org/wiki/Windows_Server)
-  - [Suggested references](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Suggested-References-for-System-Admins-%5BWindows-Based%5D) for `System Admins [Windows Based]`
+  - [Suggested references](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-references-for-system-admins-%5BWindows-based%5D-%E2%80%90-Oriented-towards-software-development) for `System Admins [Windows Based]`
 
 * [SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server)
 
