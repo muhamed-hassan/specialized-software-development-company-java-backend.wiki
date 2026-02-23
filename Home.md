@@ -16,7 +16,7 @@
 
 ![dawn-on-hp](https://github.com/user-attachments/assets/7767524d-dfaf-4093-a973-adaad6993aa8)
 
-![google-104-1920x1080](https://github.com/user-attachments/assets/da0f41b3-f83b-472f-9eda-2f96aee29145)
+![4749-silicon-valley-layoffs-tech-history](https://github.com/user-attachments/assets/ed05b453-9d78-43ab-af54-fcf539974285)
 
 ![Google-Stair](https://github.com/user-attachments/assets/898e0650-9e0f-45e5-b0d0-05343f43c6f0)
 
